@@ -1,15 +1,26 @@
 Welcome to the Research Bazaaar Cookbook.  We are using a wiki, and so we would encourage each page in the wiki to be a 'recipe' on how to run a ResBaz at your institution.
 
-To help aid in the organisation of the recipes we've created three "categories of recipes": when creating a recipe if you could categorise it via one of the following "cookbook chapters" (or add another chapter), we would be most obliged: 
+To help aid in the organisation of the recipes we've created 3x "categories of recipes": community, conference and campaign. When creating a recipe if you could categorise it via one of these three "cookbook categories" (or add another category), we would be most obliged: 
 
-DISCLAIMER: Most of the below recipes are currently linked through from GoogleDrive (where we originally created them), however we would welcome anyone transferring them over into the wiki pages so more people could find, read and edit them as they see fit.
+DISCLAIMER: Over the past 18 months of creating this community we've had a lot of experiments, which means the data, information and knowledge about 'how to run your own ResBaz' is in all kinds of places.  Most of the advice to our community is on our blog and via our twitter chats with researchers (for more in depth conversation, once people have been to one of our trainings we often have a chat room in gitter).  We also use a lot of GoogleDrive (docs, sheets, forms, slides).  In short, we've attempted to provide an FAQ with links to these various resources below.  Over the coming months (as we work with the wider international community spearheaded by Mozilla Science -the braniac's browser-) we'll organise this information into recipes on the wiki so it is easier to find, read and edit by everyone.  Finally, we promise to keep everything open so anyone can use it, and best of all Mozilla Science as the curator (and official not-for-profit organisation) of the ResBaz community will make sure everyone if fair and shares alike :)
 
+#Frequently Asked Questions (FAQs)
+Below you will find 3x FAQs on "how to do a community, conference and/or campaign" at your University/Institution.
+  * Q: **What is the cheapest way to get started doing ResBaz at my institution?**
+    * A: Building a community is the cheapest way to get started as all it takes are people at your institution whose job description includes helping researchers.  If you can get three or more of these people accross your institution (a librarian, an IT person and a tech saavy researcher) together with at least a day of their time dedicated to creating a ResBaz you can do great things.  Read the ResBaz recipes on 
+  * Q: **What if we already have a 'research community' ongoing at the institution and want to take it to the next level?**
+    * A: A healthy research community will have a 'big drum-beat event' and many regular 'small drum-beat events'.  If you have already established regular monthly small-drum-beat-events via training workshops on 'next gen digi res skillz' then you are ready for a 'big-drum beat event' => a ResBaz conference, read more about the logistics, certified trainers and tents you will need in the recipe FAQ below!
+  * Q: 
+
+## Community FAQ
   * ResBaz Recipes for a COMMUNITY!
     * recipe: PD for "Community manager" Professionalising what that means...
     * recipe: all the tools you use to get researchers talking with one another
     * recipe: how to make your own hackyhour http://melbourne.resbaz.edu.au/post/112480096364/running-your-own-hacky-hour
     * recipe: speed-dating
     * recipe: linking (bootstrapping) in with larger communities, swcarpentry, datacarpentry
+
+## Conference FAQ
   * ResBaz Recipes for a CONFERENCE!
     * what courses you want to do in the morning...
     * what social stuff you want to do in the afternoon... social stuff under the tents
@@ -17,13 +28,17 @@ DISCLAIMER: Most of the below recipes are currently linked through from GoogleDr
     * one size does not fit all... 
       * ResBaz espresso
       * ResBaz 
-    * 
+
+## Campaign FAQ
   * ResBaz Recipes for a CAMPAIGN (for digital research skills)! twitter, gitter, blog, 
     * Getting University money to recognise that digital research skills training is important.
       * People as Social Infrastructure...
     * Structure of the ResCom pyrmaid.
     * Position Descriptions for ResCom...
 
-  * ResBaz Recipes for a C__________! <-- please do add additional chapters as you see fit!
+## C_______ FAQ
+Help us create new categories of 'ResBaz Recipes' by providing an FAQ below and adding your recipes as pages in this wiki!
+  * Q: "'what question do people want to know to help them run ResBaz at their institutions?'
+    * A: 'overview of the answer and links to the wiki pages aka ResBaz recipes!'
 
 
