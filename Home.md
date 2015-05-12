@@ -1,33 +1,32 @@
-# We are just getting started on this cookbook (please contribute), further announcements at the eResearch conference. In the meantime ask us questions on Twitter (@ResPlat) and Gitter: https://gitter.im/resbaz/resbaz
+# We are just getting started on this cookbook (please contribute, go on, click 'edit'), further announcements at the eResearch conf in Brissie Oct 2015. In the meantime ask us questions on Twitter (@ResPlat) and Gitter: https://gitter.im/resbaz/resbaz
 
-Welcome to the Research Bazaaar Cookbook.  We are using a wiki, and so we would encourage each page in the wiki to be a 'recipe' on how to run a ResBaz at your institution.
+Welcome to the Research Bazaaar Cookbook.  We are using a wiki, and the metaphor of a cookbook.  In short, each page in the wiki should be a 'recipe' on how you run a "Research Bazaar" at your institution.
+
+![Introducing the ResBaz cookbook at THETA2015](https://pbs.twimg.com/media/CEyZg3SVAAAbXk_.png)
 
 To help aid in the organisation of the recipes we've created 3x "categories of recipes": 
 
   * Community ResBaz Recipes (skill level: simplz spare time fun!)
   * Conference ResBaz Recipes (skill level: a day of pay keeps the community at bay)
-  * Campaign ResBaz Recipes (skill level: kung fu cat wrangler)
+  * Campaign ResBaz Recipes (skill level: kung fu cat wranglers unite)
 
 When creating a recipe if you could categorise it via one of these three "cookbook categories" (or add another category), we would be most obliged: 
 
-DISCLAIMER: Over the past 18 months of creating this community we've had a lot of experiments, which means the data, information and knowledge about 'how to run your own ResBaz' is in all kinds of random places.  Most of the advice to our community is on our blog and via our twitter chats with researchers (for more in depth conversation, once people have been to one of our trainings we often have a chat room in gitter).  We also use a lot of GoogleDrive (docs, sheets, forms, slides).  In short, we've attempted to provide an FAQ with links to these various resources below.  Over the coming months (as we work with the wider international community spearheaded by Mozilla Science - the brainiac's browser ;-D) we'll organise this information into recipes on the wiki so it is easier to find, read and edit by everyone.  Finally, we promise to keep everything open so anyone can use it, and best of all Mozilla Science as the community curator (and official not-for-profit organisation) will make sure everyone if fair and shares alike :)  If you have a question at anytime please don't hesitate to tweet me @DFFlanders or join for more in depth questions join the Gitter chat room: https://gitter.im/resbaz/resbaz
+DISCLAIMER: Over the past 18 months of creating this community we've had a lot of experiments, which means the data, information and knowledge about 'how to run a ResBaz at your Uni' is in all kinds of random places.  Most of the advice to our community is on our blog and via our twitter chats with researchers (once people have been to one of our trainings we often have more in depth discussions via our chat room in Gitter).  We also use a lot of GoogleDrive (docs, sheets, forms, slides).  In short, we've attempted to provide an FAQ with links to these various resources below.  Over the coming months (as we work with the wider international community spearheaded by Mozilla Science - "the brainiac's browser" ;-D) we'll organise this information into recipes on the wiki so it is easier to find, read and edit by everyone.  Finally, we promise to keep everything open so anyone can use it, and best of all Mozilla Science as the community curator (as one of the oldest open source projects and not-for-profit foundations) will encourage everyone to be fair and share alike :)  If you have a question at anytime please don't hesitate to tweet me @DFFlanders or for more in depth questions join the Gitter chat room: https://gitter.im/resbaz/resbaz
 
 #Frequently Asked Questions (FAQs)
 Below you will find 3x FAQs on "how to do a community, conference and/or campaign" at your University/Institution.
   * Q: **What is the cheapest / most cost effective way to get started doing ResBaz at my institution?**
-    * A: Building a community is the cheapest way to get started as all it takes are people at your institution whose job description includes helping researchers.  If you can get three or more of these people across your institution (a librarian, an IT person and a tech saavy researcher) together with at least a day of their time dedicated to creating a ResBaz you can do great things.  Read the ResBaz recipes on 
+    * A: Building a community is the cheapest way to get started as all it takes are people at your institution whose job description includes 'helping researchers'.  If you can get three or more of these people across your institution (a librarian, an IT developer and excited postgraduate researcher) together with at least a day of their time per month dedicated to creating a ResBaz you can do great things.  Read the FAQ below on ResBaz COMMUNITY recipes.
   * Q: **What if we already have a 'research community' ongoing at the institution and want to take it to the next level?**
-    * A: A healthy research community will have a 'big drum-beat event' and many regular 'small drum-beat events'.  If you have already established regular monthly small-drum-beat-events via training workshops on 'next gen digi res skillz' then you are ready for a 'big-drum beat event' => a ResBaz conference, read more about the logistics, certified trainers and tents you will need in the recipe FAQ below!
-  * Q: How do we market ResBaz to capture the correct audience?
-    * TBA
-  * Q: How do we keep the ResBaz audience engaged?
-    * TBA
-  * Q: Who can I chat to if I want to learn from another institution about how they got their #ResBaz community going at their institution?
-    * TBA
-  * Q: How will building a ResBaz Community help my Institution attract more students into PHD's (and covert them to successful ECRs)?
-    * TBA
+    * A: A healthy researcher community will have a 'big drum-beat event' and many regular 'small drum-beat events'.  If you have already established regular monthly small-drum-beat-event (via training, workshops or social events) then you are ready for a 'big-drum beat event' => a ResBaz conference, read more about the logistics, certified trainers and tents you will need in the CONFERENCE recipe FAQ below!
+  * Q: **How do we convince our University to fund a Research Bazaar so that they will understand the overall value to the University for providing "next generation digital research skills"**
+    * A: Getting researchers to use next gen digi res skills is not a typical IT task.  You can't just build a new tool (or announce a new dataset) for researchers, slap a helpdesk on it and expect it to get used (this is called "build it and they will come syndrome" <-- you ain't facebook, mate).  You need a community of researchers working together on the tool sharing their ideas via trusted relationships (shocking researchers are humans too!).  Or to use management speak, the University has spent millions on rolling out the "hard layers" of their infrastructure, they now must provide the "soft layers" of their digital infrastructure layer cake.  Cool management slang like this and more below in the FAQ on building a CAMPAIGN to get ResBaz funded by your institution.
 
 ## Community FAQ
+  * Q: How do we keep the ResBaz audience engaged?
+    * TBA
+
   * ResBaz Recipes for a COMMUNITY!
     * recipe: PD for "Community manager" Professionalising what that means...
     * recipe: all the tools you use to get researchers talking with one another
@@ -37,6 +36,11 @@ Below you will find 3x FAQs on "how to do a community, conference and/or campaig
     * What defines a ResBaz community 
     * How do you create a community
     * How do you keep the community engaged
+  * Q: How do we market ResBaz to capture the correct audience?
+    * TBA
+  * Q: Who can I chat to if I want to learn from another institution about how they got their #ResBaz community going at their institution?
+  * Q: How will building a ResBaz Community help my Institution attract more students into PHD's (and covert them to successful ECRs)?
+    * TBA
 
 ## Conference FAQ
   * ResBaz Recipes for a CONFERENCE!
