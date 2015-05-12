@@ -25,8 +25,8 @@ Below you will find 3x FAQs on "how to do a community, conference and/or campaig
 
 ## Community FAQ
   * **Q: What is the first thing you need to do at your Uni to get ResBaz going?"
-    *A: get three people at your Uni who have Twitter accounts and start having a conversation online in the public, tagging your tweets with #ResBaz <-- you will get like-minded followers :)  Start talking about what new cool res apps and datasets interest the researchers you personally known.  
-    * Recipe: The TileMill Training Course: At the start we were talking about the need for more beautiful-scholarly-looking-maps in research publications and how research which has a map is much more likely to be downloaded and cited.
+    * A: get three people at your Uni who have Twitter accounts and start having a conversation online in the public, tagging your tweets with #ResBaz <-- you will get like-minded followers :)  Start talking about what new cool res apps and datasets interest the researchers you personally known.  
+    * **Recipe**: The TileMill Training Course: At the start we were talking about the need for more beautiful-scholarly-looking-maps in research publications and how research which has a map is much more likely to be downloaded and cited.
 
 
 ***
