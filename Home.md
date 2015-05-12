@@ -23,7 +23,7 @@ Below you will find 3x FAQs on "how to do a community, conference and/or campaig
   * ResBaz Recipes for a COMMUNITY!
     * recipe: PD for "Community manager" Professionalising what that means...
     * recipe: all the tools you use to get researchers talking with one another
-    * recipe: how to make your own hackyhour http://melbourne.resbaz.edu.au/post/112480096364/running-your-own-hacky-hour
+    * recipe: [how to make your own hackyhour](http://melbourne.resbaz.edu.au/post/112480096364/running-your-own-hacky-hour)
     * recipe: speed-dating
     * recipe: linking (bootstrapping) in with larger communities, swcarpentry, datacarpentry
     * What defines a ResBaz community 
