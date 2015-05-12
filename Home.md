@@ -1,4 +1,4 @@
-#wWe are just getting started on this cookbook (please contribute), further announcements at the eResearch conference. In the meantime ask us questions on Twitter (@ResPlat) and Gitter: https://gitter.im/resbaz/resbaz
+# We are just getting started on this cookbook (please contribute), further announcements at the eResearch conference. In the meantime ask us questions on Twitter (@ResPlat) and Gitter: https://gitter.im/resbaz/resbaz
 
 Welcome to the Research Bazaaar Cookbook.  We are using a wiki, and so we would encourage each page in the wiki to be a 'recipe' on how to run a ResBaz at your institution.
 
