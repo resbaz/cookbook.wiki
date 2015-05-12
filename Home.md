@@ -42,8 +42,11 @@ Ingredients , Preparation , Cooking
     * How many trainers per person is required?
     * How do we feed the masses?
     * How do we choose who can attend?
-    * What are the expectations of the chosen participants
-    * 
+    * What are the expectations of the chosen participants?
+    * How important is a Post Conference Survey?
+    * What types of activities can we do as Ice Breakers?
+    * What activities can we do to unite the group?
+    
 
 ## Campaign FAQ
   * ResBaz Recipes for a CAMPAIGN (for digital research skills)! twitter, gitter, blog, 
@@ -51,6 +54,7 @@ Ingredients , Preparation , Cooking
       * People as Social Infrastructure...
     * Structure of the ResCom pyrmaid.
     * Position Descriptions for ResCom...
+    
 
 ## C_______ FAQ
 Help us create new categories of 'ResBaz Recipes' by providing an FAQ below and adding your recipes as pages in this wiki!
