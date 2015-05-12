@@ -19,12 +19,19 @@ Below you will find 3x FAQs on "how to do a community, conference and/or campaig
   * Q: **What is the easiest / cheapest / most cost effective way to get started doing ResBaz at my institution? Spoiler alert! => community training!**
     * A: Building a community is the cheapest way to get started as all it takes are people at your institution whose job description includes 'helping researchers'.  If you can get three or more of these people across your institution (a librarian, an IT developer and excited postgraduate researcher) together with at least a day of their time per month dedicated to creating some training on a next gen digi res skill you know and all love, you are well on your way!  Read the FAQ below on ResBaz COMMUNITY recipes.
   * Q: **What if we already have a 'research community' ongoing at the institution and want to take it to the next level?**
-    * A: A healthy researcher community will have a 'big drum-beat event' and many regular 'small drum-beat events'.  If you have already established regular monthly small-drum-beat-event (via training, workshops or social events) then you are ready for a 'big-drum beat event' => a ResBaz conference, read more about the logistics, certified trainers and tents you will need in the CONFERENCE recipe FAQ below!
+    * A: Healthy researcher communities will have a 'big drum-beat event' and many regular 'small drum-beat events' (usually a quarterly/monthly training).  If you have already established regular small-drum-beat-events then you are ready for a 'big-drum beat event' => a ResBaz conference, read more about the logistics, certified trainers and tents you will need in the CONFERENCE recipes FAQ below!
   * Q: **How do we convince our University to fund a Research Bazaar so that they will understand the overall value to the University for providing "next generation digital research skills"**
-    * A: Getting researchers to use next gen digi res skills is not a typical IT task.  You can't just build a new tool (or announce a new dataset) for researchers, slap a helpdesk on it and expect it to get used (this is called "build it and they will come syndrome" <-- you ain't facebook, mate).  You need a community of researchers working together on the tool sharing their ideas via trusted relationships (shocking researchers are humans too!).  Or to use management speak, the University has spent millions on rolling out the "hard layers" of their infrastructure, they now must provide the "soft layers" of their digital infrastructure layer cake.  Cool management slang like this and more below in the FAQ on building a CAMPAIGN to get ResBaz funded by your institution.
+    * A: Getting researchers to use next gen digi res skills is not a typical IT dept (or library) task.  You can't just build a new tool (or announce a new dataset) for researchers, slap a helpdesk on it and expect it to get used (this is called "build it and they will come syndrome" <-- you ain't facebook, mate).  You need a community of researchers working together on the tool sharing their ideas via trusted relationships (shocking news: "researchers are humans too!").  Or to use management speak, the University has spent millions on rolling out the "hard layers" of their digital infrastructure, they now must provide the "soft layers" atop their digital infrastructure layer cake (who wants a cake without candles!).  Cool management slang like this and more below in the FAQ on building a CAMPAIGN to get ResBaz funded by your institution.
 
 ## Community FAQ
-  * Q: How do we keep the ResBaz audience engaged?
+  * **Q: What is the first thing you need to do at your Uni to get ResBaz going?"
+    *A: get three people at your Uni who have Twitter accounts and start having a conversation online in the public, tagging your tweets with #ResBaz <-- you will get like-minded followers :)  Start talking about what new cool res apps and datasets interest the researchers you personally known.  
+    * Recipe: The TileMill Training Course: At the start we were talking about the need for more beautiful-scholarly-looking-maps in research publications and how research which has a map is much more likely to be downloaded and cited.
+
+
+***
+
+  * **Q: How do we keep the ResBaz audience engaged?**
     * TBA
 
   * ResBaz Recipes for a COMMUNITY!
