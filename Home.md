@@ -25,12 +25,20 @@ Below you will find 3x FAQs on "how to do a community, conference and/or campaig
 
 ## Community FAQ
   * **Q: What is the first thing you need to do at your Uni to get ResBaz going?"
-    * A: get three people at your Uni who have Twitter accounts and start having a conversation online in the public, tagging your tweets with #ResBaz <-- you will get like-minded followers :)  Start talking about what new cool res apps and datasets interest the researchers you personally known.  
-    * **Recipe**: The TileMill Training Course: At the start we were talking about the need for more beautiful-scholarly-looking-maps in research publications and how research which has a map is much more likely to be downloaded and cited.
+    * A: get three people at your Uni who have Twitter accounts and start having a conversation online in the public, tagging your tweets with #ResBaz <-- you will get like-minded followers :)  Start talking about real researchers (whom you each personally known) and ask them what new cools tools and datasets they are using.
+    * **Recipe: [COMING SOON] Getting started with Twitter and hashtag #ResBaz <-- seriously dude, get the t-shirt and learn the hashtag-hand-sign already #hashtagblam. 
+
+  * **Q: We know of a really cool tool (and/or dataset) which half a dozen researchers would love some help on in using.  How do we setup training to make sure we are not wasting their time?!
+    * A: Blog before, blog during, blog after, blog in your sleep, blog everything - then reflect on your blog posts.  The primary value of having a blog is not so you can talk to the world, it is so you can talk to yourself and your fellow co-conspirators.  Because people freak-out when they publish something on the Web they usually spend a bit more time writing it than the average email, this means you'll have trail (and links) which you can point to as you progress, reflect and iterate.  There is no project plan to be written for a ResBaz, just a commitment to be critically honest after every event you run.  A blog keep your team humble and keeps them communicating in the open with your community (instead of through private closed exclusive emails).  ResBaz is an Open Community, or it is NOT a ResBaz.
+    * **Recipe**: [COMING SOON] Setting up you ResBaz blog.
+
+  * **Q: How do we setup our first training event?
+    * A: You are not alone, and you need to make sure to learn the NinjaFu skills of "PEDAGOGY" (so as to assure you are NOT do boring IT training #snore)
+    * **Recipe**: [COMING SOON] The TileMill Training Course: At the start we were talking about the need for more beautiful-scholarly-looking-maps in research publications and how research which has a map is much more likely to be downloaded and cited.
 
 
 ***
-
+DANGER - WORKING DRAFT QUESTIONS BELOW (please do edit and add your own questions about ResBizzle, Yo:
   * **Q: How do we keep the ResBaz audience engaged?**
     * TBA
 
