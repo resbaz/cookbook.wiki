@@ -32,7 +32,7 @@ Below you will find 3x FAQs on "how to do a community, conference and/or campaig
 
 ## Conference FAQ
   * ResBaz Recipes for a CONFERENCE!
-Ingredients , Preparation , Baking
+Ingredients , Preparation , Cooking
     * what courses you want to do in the morning...
     * what social stuff you want to do in the afternoon... social stuff under the tents
     * what to do in the evening...
