@@ -28,6 +28,8 @@ Below you will find 3x FAQs on "how to do a community, conference and/or campaig
     * A: get three people at your Uni who have Twitter accounts and start having a conversation online in the public, tagging your tweets with #ResBaz <-- you will get like-minded followers :)  Start talking about real researchers (whom you each personally known) and ask them what new cools tools and datasets they are using.
     * **Recipe: [COMING SOON] Getting started with Twitter and hashtag #ResBaz <-- seriously dude, get the t-shirt and learn the hashtag-hand-sign already #hashtagblam. 
 
+  * Q What is the difference between the #ResBaz twitter hashtag and @ResBaz twitter handle? 
+
   * **Q: We know of a really cool tool (and/or dataset) which half a dozen researchers would love some help on in using.  How do we setup training to make sure we are not wasting their time?!
     * A: Blog before, blog during, blog after, blog in your sleep, blog everything - then reflect on your blog posts.  The primary value of having a blog is not so you can talk to the world, it is so you can talk to yourself and your fellow co-conspirators.  Because people freak-out when they publish something on the Web they usually spend a bit more time writing it than the average email, this means you'll have trail (and links) which you can point to as you progress, reflect and iterate.  There is no project plan to be written for a ResBaz, just a commitment to be critically honest after every event you run.  A blog keep your team humble and keeps them communicating in the open with your community (instead of through private closed exclusive emails).  ResBaz is an Open Community, or it is NOT a ResBaz.
     * **Recipe**: [COMING SOON] Setting up you ResBaz blog.
