@@ -1,5 +1,7 @@
 Welcome to the Research Bazaaar (ResBaz) Cookbook! We are fond of saying that ResBaz is a community, conference and campaign, and this wiki contains tips, tricks and advice relevant to each of those areas.
 
+If you'd like to chat in a more interactive fashion, jump on our [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter) and/or our monthly [24-hour ResBaz community call](melbourne.resbaz.edu.au/resdesk).
+
 ## Community
 
 There are so many different digital research tools out there today that it would be impossible for any institution to provide a central help desk. Instead, the ResBaz philosophy is to build communities of researchers around common tools so that they can help each other. If you're interested in building a community of researchers in your area, follow these links:
