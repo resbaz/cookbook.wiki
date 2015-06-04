@@ -11,6 +11,7 @@ The [first ever ResBaz conference](http://melbourne.resbaz.edu.au/ResBaz2015) wa
 
 In 2016, the ResBaz conference is going global. On February 1-3, ResBaz events will be held simultaneously at university campuses in Oceania, Europe, North America and Asia (and we'd be happy to add others to the list). These events can be as large as the 3-day Melbourne extravaganza of 2015, or as small and simple as a Software Carpentry workshop followed by social drinks afterwards. If you're interested in hosting a ResBaz conference event, these pages will help:
 * [[Conference FAQs|Conference FAQs]]
+* [[Information for hosts|Information for hosts]]
 * [[List of ResBaz host sites|List of ResBaz host sites]]
 
 ## Campaign
