@@ -1,6 +1,4 @@
-### Introduction
-
-A ResBaz conference at your institution can bring together students, researchers and programmers to share skills and make connections in a 2-day festival of skill sharing; in this chapter, we'll lay out the steps and timeline for organizing your own ResBaz conference.
+A ResBaz conference at your institution can bring together students, researchers and programmers to share skills and make connections at an (up to) 3-day festival of skill sharing. On this page, we'll lay out the steps and timeline for organizing your own ResBaz conference.
 
 ## Timeline
 
