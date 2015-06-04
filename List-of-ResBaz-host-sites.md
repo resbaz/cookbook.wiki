@@ -1,5 +1,5 @@
 | Site | Organisation | ResBazador/s (host/s) | Helpers | Status |
-| :----- | :------ | :----- | :---- |
+| :----- | :------ | :----- | :---- | :---- |
 | University of Melbourne | [Research Platform Services](https://twitter.com/resplat) | [David Flanders](https://twitter.com/dfflanders), [Fiona Tweedie](https://twitter.com/fctweedie), [Damien Irving](https://twitter.com/drclimate) |  | Confirmed |
 | University of Technology, Sydney |  | [Peter Sefton](https://twitter.com/ptsefton) |  |  |
 | University of Oklahoma | | [Jonah Duckles](https://twitter.com/jduckles) |  |  |
