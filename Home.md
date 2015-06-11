@@ -1,6 +1,6 @@
 Welcome to the Research Bazaaar (ResBaz) Cookbook! We are fond of saying that ResBaz is a community, conference and campaign, and this wiki contains tips, tricks and advice relevant to each of those areas.
 
-If you'd like to chat in a more interactive fashion, jump on our [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter) and/or our monthly [24-hour ResBaz community call](melbourne.resbaz.edu.au/resdesk).
+If you'd like to chat in a more interactive fashion, jump on our [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter) and/or our monthly [24-hour ResBaz community call](http://melbourne.resbaz.edu.au/resdesk).
 
 ## Community
 
