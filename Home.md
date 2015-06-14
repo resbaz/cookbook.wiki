@@ -17,7 +17,7 @@ Consistent with the spirit of ResBaz, the conference focused on creating opportu
 
 In 2016, the ResBaz conference is going global. On February 1-3, ResBaz events will be held simultaneously at university campuses around the world. Some of these events will be as large as the 3-day Melbourne extravaganza, while others will be as small as a single Software Carpentry workshop. If you're interested in hosting a ResBaz event, these pages have all the help information you need:
 * [[List of ResBaz host sites|List of ResBaz host sites]]
-* [[Information for hosts|Information for hosts]]
+* [[Timeline for hosts|Timeline for hosts]]
 * [[Conference FAQs|Conference FAQs]]
 
 ## Campaign
