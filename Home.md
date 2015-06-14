@@ -11,7 +11,7 @@ There are so many different digital research tools out there today that it would
 
 ## Conference
 
-The [first ever ResBaz conference](http://melbourne.resbaz.edu.au/ResBaz2015) was held in Melbourne, Australia on 16-18 February 2015. While a typical academic conference focuses on *what* delegates are researching, the ResBaz conference focused on *how* they conduct that research. It turns out that while researchers from different fields have little in common in terms of their research results (i.e. the stuff of regular conferences), they often have a lot in common with respect to the digital tools used to generate those results. 
+The [first ever ResBaz conference](http://melbourne.resbaz.edu.au/ResBaz2015) was held in Melbourne, Australia on 16-18 February 2015. While a typical academic conference focuses on *what* delegates are researching, the ResBaz conference focused on *how* they conduct that research. It turns out that while researchers from different fields usually have little in common in terms of their research results (i.e. the stuff of regular conferences), they often have a lot in common with respect to the digital tools used to generate those results. 
 
 Consistent with the spirit of ResBaz, the conference focused on creating opportunities for researchers to share their digital skills. The formal classes on topics such as computer programming and computer aided design were taught by practicing researchers (as opposed to IT professionals), and the social events had a very strong knowledge sharing component.
 
