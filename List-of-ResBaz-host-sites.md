@@ -11,7 +11,7 @@ Please feel free to add your name/site!
 | Auckland, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [Nick Jones](https://twitter.com/nickdjones), [John Rugis](https://twitter.com/j_rugis) |  |
 | Brisbane, Australia | Queensland University of Technology | | [Stephanie Bradbury](https://twitter.com/stephbradbury) | [Paula Andrea](https://twitter.com/orchid00) |
 | Perth, Australia | Curtin University |  | [Raffaella Demichelis](https://twitter.com/raffademichelis), Andrew Rohl | [Amy Whitehead](https://twitter.com/nzwormgirl), [Michael Strack](https://twitter.com/mixtrak)  | 
-| Dunedin, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [Nick Jones](https://twitter.com/nickdjones), [John Rugis](https://twitter.com/j_rugis) | [Tom Kelly](https://twitter.com/tomkxy)  |
+| Dunedin, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [Nick Jones](https://twitter.com/nickdjones), [John Rugis](https://twitter.com/j_rugis) | [Tom Kelly](https://twitter.com/tomkxy), [James Boocock](https://twitter.com/smilefreaklol)  |
 | Poole, England | Bournemouth University |  | [Julie Northam](https://twitter.com/researchjulie) |  |
 | Melbourne, Australia | Swinburne University of Technology | | [Arna Karick](https://twitter.com/drarnakarick) | |
 | Adelaide, Australia | University of Adelaide | | [Vicky Thomson](https://twitter.com/Vicki_Thomson) | |
