@@ -6,7 +6,7 @@ Please feel free to add your name/site!
 | :--- | :----- | :------ | :----- | :---- |
 | Melbourne, Australia | University of Melbourne | [Research Platform Services](https://twitter.com/resplat) | [David Flanders](https://twitter.com/dfflanders), [Fiona Tweedie](https://twitter.com/fctweedie), [Damien Irving](https://twitter.com/drclimate) |  |
 | Sydney, Australia | University of Technology, Sydney |  | [Peter Sefton](https://twitter.com/ptsefton) | [Kaitlyn Lieschke](https://twitter.com/kaitylieschke), [Scott Gleason](https://twitter.com/polescars), [Vince Polito](https://twitter.com/vincepsy) |
-| Sydney, Australia | University of Sydney | [Alex Holcombe](https://twitter.com/ceptional) | [Fabian Held](http://twitter.com/fpheld), Westa Domonova | 
+| Sydney, Australia | University of Sydney | | [Alex Holcombe](https://twitter.com/ceptional) | [Fabian Held](http://twitter.com/fpheld), Westa Domonova | 
 | Norman, Oklahoma | University of Oklahoma | | [Jonah Duckles](https://twitter.com/jduckles) |  |
 | Southampton, England | University of Southampton | [Software Sustainability Institute](https://twitter.com/softwaresaved) | [Les Carr](https://twitter.com/lescarr) |  |
 | Auckland, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [Nick Jones](https://twitter.com/nickdjones), [John Rugis](https://twitter.com/j_rugis) |  |
