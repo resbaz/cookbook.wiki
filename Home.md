@@ -10,12 +10,12 @@ If you like what you see in this cookbook and are serious about starting a ResBa
 
 If you are interested in having this training at your institution [please ping us on Twitter](https://twitter.com/ResBaz) and we'll have a "ResBazador" get in contact with you to schedule the training so you can make the ResBaz way work for your institution ;-D
 
-## Community
+## Starting a ResBaz Community
 
 There are so many different digital research tools out there today that it would be impossible for any institution to provide a central help desk. Instead, the ResBaz philosophy is to build communities of researchers around common tools so that they can help each other. If you're interested in building a community of researchers in your area, follow these links for tips and advice:
 * [[Community FAQs|Community FAQs]]
 
-## Conference
+## Starting a ResBaz Conference
 
 The [first ever ResBaz conference](http://melbourne.resbaz.edu.au/ResBaz2015) was held in Melbourne, Australia on 16-18 February 2015. While a typical academic conference focuses on *what* delegates are researching, the ResBaz conference focused on *how* they conduct that research. It turns out that while researchers from different fields usually have little in common in terms of their research results (i.e. the stuff of regular conferences), they often have a lot in common with respect to the digital tools used to generate those results. 
 
@@ -26,7 +26,7 @@ In 2016, the ResBaz conference is going global. On February 1-3, ResBaz events w
 * [[Timeline for hosts|Timeline for hosts]]
 * [[Ideas for classes and social activites|Ideas for classes and social activites]]
 
-## Campaign
+## Starting a ResBaz Campaign
 
 Last but certainly not least, ResBaz is a campaign to raise awareness about the fact that researchers are crying out for training in the latest digital research skills. At the following pages we share advice on getting your institution to support the delivery of training opportunities for researchers:
 * [[Campaign FAQs|Campaign FAQs]]
