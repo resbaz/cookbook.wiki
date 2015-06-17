@@ -8,6 +8,8 @@ If you like what you see in this cookbook and are serious about starting a ResBa
 
 ![Doing Research the ResBaz way means brining people together as a community, as a campaign and via conferences - we can explain how we do it so you can adapt and do it better for your institution](https://pbs.twimg.com/media/CHqhiwtUEAAGic6.png)
 
+If you are interested in having this training at your institution [please ping us on Twitter](https://twitter.com/ResBaz) and we'll have a "ResBazador" get in contact with you to schedule the training so you can make the ResBaz way work for your institution ;-D
+
 ## Community
 
 There are so many different digital research tools out there today that it would be impossible for any institution to provide a central help desk. Instead, the ResBaz philosophy is to build communities of researchers around common tools so that they can help each other. If you're interested in building a community of researchers in your area, follow these links for tips and advice:
