@@ -2,13 +2,11 @@ Welcome to the Research Bazaaar (ResBaz) Cookbook!
 
 ResBaz is a global movement that aims to equip researchers with the digital skills required to conduct cutting-edge research in the 21st century. Rather than relying solely on external assistance from IT professionals, our focus is on empowering researchers to help themselves. This is achieved through "community, conference and campaign," and this wiki contains tips, tricks and advice relevant to each of those areas.
 
-If you'd like to chat in a more interactive fashion, jump on our [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter) and/or our monthly [24-hour ResBaz community call](http://melbourne.resbaz.edu.au/resdesk).
+If you'd like to chat in a more interactive fashion, jump on our [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter), tweet [@ResBaz](https://twitter.com/ResBaz) and/or attend our monthly [24-hour ResBaz community call](http://melbourne.resbaz.edu.au/resdesk).
 
-If you like what you see in this cookbook and are serious about starting a ResBaz community at your institution we'll pay for one of our ResBazadors (people who have operate ResBaz communities) to fly out and put on a half-day training workshop with your research support staff so you can workshop how to kick-start the ResBaz you want at your Uni!
+If you like what you see in this cookbook and are serious about starting a ResBaz community at your institution, get in contact via one of the channels listed above and we'll pay for one of our ResBazadors (people who have operate ResBaz communities) to fly out and put on a half-day training workshop with your research support staff so you can workshop how to kick-start the ResBaz you want at your Uni!
 
 ![Doing Research the ResBaz way means brining people together as a community, as a campaign and via conferences - we can explain how we do it so you can adapt and do it better for your institution](https://pbs.twimg.com/media/CHqhiwtUEAAGic6.png)
-
-If you are interested in having this training at your institution [please ping us on Twitter](https://twitter.com/ResBaz) and we'll have a "ResBazador" get in contact with you to schedule the training so you can make the ResBaz way work for your institution ;-D
 
 ## Starting a ResBaz Community
 
