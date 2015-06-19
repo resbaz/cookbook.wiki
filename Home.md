@@ -2,7 +2,7 @@ Welcome to the Research Bazaaar (ResBaz) Cookbook!
 
 ResBaz is a global movement that aims to equip researchers with the digital skills required to conduct cutting-edge research in the 21st century. Rather than relying solely on external assistance from IT professionals, our focus is on empowering researchers to help themselves. This is achieved through "community, conference and campaign," and this wiki contains tips, tricks and advice relevant to each of those areas.
 
-If you'd like to chat in a more interactive fashion, jump on our [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter), tweet [@ResBaz](https://twitter.com/ResBaz) and/or attend our monthly [24-hour ResBaz community call](http://melbourne.resbaz.edu.au/resdesk).
+If you'd like to chat in a more interactive fashion, jump on our [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter), tweet [@ResBaz](https://twitter.com/ResBaz) and/or attend our monthly [[24-hour ResBaz community call|ResDesk: the global ResBaz community call]].
 
 > If you like what you see in this cookbook and are serious about starting a ResBaz community, get in contact via one of the channels listed above. We'll pay for one of our ResBazadors (people who are involved in coordinating a ResBaz community) to fly out and put on a half-day training workshop with your research support staff, so you can figure out how to kick-start the ResBaz you want at your institution!
 
