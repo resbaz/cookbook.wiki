@@ -14,8 +14,3 @@ Software Carpentry and Data Carpentry are also a particularly good fit for ResBa
 | 19-20 Jan, 2016 | Brisbane, Australia | [Belinda Weaver](https://twitter.com/cloudaus) |
 | 25-26 Jan, 2016 | Melbourne, Australia | [Damien Irving](https://twitter.com/drclimate) |
 | 28-29 Jan, 2016 | Auckland, New Zealand | [Nick Jones](https://twitter.com/nickdjones) |
-
-
-## Social activities
-
-List of social activity ideas to come.
