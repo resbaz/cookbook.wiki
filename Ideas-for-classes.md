@@ -1,5 +1,3 @@
-## Classes
-
 As mentioned on the homepage, a defining feature of a ResBaz conference is that the classes are taught by researchers as opposed to IT professionals. Here's some ideas/resources for running researcher-led classes:
 * The global organisation that has led the way in researcher-led training is [Software Carpentry](https://software-carpentry.org/), so their lessons on scientific computing (e.g. unix shell, Python, MATLAB, R, git/GitHub) are a perfect fit for a ResBaz conference. At the 2015 conference in Melbourne three Software Carpentry workshops were held simultaneously.
 * [Data Carpentry](http://datacarpentry.org/) is a sister organisation of Software Carpentry, which focuses on domain specific courses on topics such as spreadsheets, databases and programming with Python or R.
