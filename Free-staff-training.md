@@ -1,4 +1,5 @@
-#The Resbaz-way
+# The Resbaz-way
+
 If you are serious about having a ResBaz at your institution (so more next gen digi res skills will communally spread!), then there is no better way to get started than a training day with someone who is already running a ResBaz at their institution.
 
 Below you will find a ticklist of what you will need to prepare so you are eligible for a ResBazador to come out and facilitate training with your team (free of charge).
