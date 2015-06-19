@@ -1,0 +1,18 @@
+As mentioned on the homepage, a defining feature of a ResBaz conference is social activities that encourage networking and knowledge sharing between researchers. Here's some ideas/resources for ResBaz social activities:
+
+#### Digital toolbox poster session
+
+Rather than a typical poster session displaying research results, the 2015 Melbourne conference had participants create posters showing the tools in their digital toolbox. You can see details and example posters [here](http://melbourne.resbaz.edu.au/post/108054124634/the-resbaz-poster-session-with-a-difference). 
+
+#### A knowledge bazaar 
+
+The attendees at a ResBaz conference have skills and knowledge is all sorts of different areas, so the challenge as a conference organiser is to get them to share that information in a fun, non threatening environment. Hosted under a large tent (i.e. a bazaar/marketplace setup - hence the name of the conference), the knowledge bazaar at the 2015 Melbourne conference was a mix of short informative talks, networking opportunities, fun and games, intellectual debates, interesting exhibitors and great food. You can read all about it [here](http://melbourne.resbaz.edu.au/post/108390948129/look-whos-coming-to-the-bazaar).
+
+#### "Keystory" speakers 
+
+At a typical academic conference keynote presenters will talk about their research. While that’s all well and good, what you don’t get to hear so much about is their story. How did they get to where they are today? Why are they so passionate about what they do? For the 2015 Melbourne conference we picked three of the most interesting people we know in academia and asked them to present a “keystory” instead. You can see a recording of the keystories at the [ResBaz YouTube channel](https://www.youtube.com/playlist?list=PLkBeePYo-_VDrwlIPAZU4q_wRh6wOPgES).
+
+#### Therapy session
+
+Research life is stressful. For some 
+
