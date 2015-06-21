@@ -4,7 +4,7 @@ ResBaz is a global movement that aims to equip researchers with the digital skil
 
 If you'd like to chat in a more interactive fashion, jump on our [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter), tweet [@ResBaz](https://twitter.com/ResBaz) and/or attend our monthly [[24-hour ResBaz community call|ResDesk: the global ResBaz community call]].
 
-> If you like what you see in this cookbook and are serious about starting a ResBaz community, get in contact via one of the channels listed above. We'll pay for one of our ResBazadors (people who are involved in coordinating a ResBaz community) to fly out and put on a half-day training workshop with your research support staff, so you can figure out how to kick-start the ResBaz you want at your institution!
+> If you like what you see in this cookbook and are serious about starting a ResBaz community, get in contact via one of the channels listed above. We have funding to pay for one of our ResBazadors (people who are involved in coordinating a ResBaz community) to fly out and put on a half-day training workshop with your research support staff, so you can figure out how to kick-start the ResBaz you want at your institution!
 
 > ![Doing Research the ResBaz way means brining people together as a community, as a campaign and via conferences - we can explain how we do it so you can adapt and do it better for your institution](https://pbs.twimg.com/media/CHqhiwtUEAAGic6.png)
 
