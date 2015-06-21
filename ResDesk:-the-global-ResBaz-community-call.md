@@ -5,10 +5,12 @@ An obstacle to taking ResBaz global is the timezone barrier. Half the world is a
 #### Time
 Starts at 8am on **Thursday 25 June** on the east coast of Australia (i.e. AEST) and then makes it’s way around the world. Here’s the shift times in UTC ([this site](http://www.timeanddate.com/worldclock/converter.html) is great for making timezone conversions):
 
-* Damien Irving (@DrClimate on Twitter / @DamienIrving on Gitter): 22:00 UTC, Wed 24 Jun - 04:00 UTC Thu 25 Jun
-* David Flanders (@dfflanders / @dfflanders): 04:00 - 10:00 UTC, Thu 25 Jun
-* Leslie Carr (@lescarr / @lescarr): 10:00 - 16:00 UTC, Thu 25 Jun
-* Bill Mills (@billdoesphysics / @BillMills): 16:00 - 22:00 UTC, Thu 25 Jun
+| Host | Twitter | Gitter | Shift |
+| --- | --- | --- | --- |
+| Damien Irving | @DrClimate | @DamienIrving | 22:00 UTC, Wed 24 Jun - 04:00 UTC Thu 25 Jun |
+| David Flanders | @dfflanders | @dfflanders | 04:00 - 10:00 UTC, Thu 25 Jun |
+| Leslie Carr | @lescarr | @lescarr | 10:00 - 16:00 UTC, Thu 25 Jun |
+| Bill Mills | @billdoesphysics | @BillMills | 16:00 - 22:00 UTC, Thu 25 Jun |
 
 The only pause in the conversation will be from 10-11am AEST for the [Mozilla Science Lab Australasia Community Call](https://www.mozillascience.org/save-the-date-mozilla-science-australasia-call-june-25/), which we figured would be of interest to ResBazadors in Australia and New Zealand. 
 
