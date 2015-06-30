@@ -19,7 +19,13 @@ The [first ever ResBaz conference](http://melbourne.resbaz.edu.au/ResBaz2015) wa
 
 Consistent with the spirit of ResBaz, the conference focused on creating opportunities for researchers to share their digital skills. The formal classes on topics such as computer programming and computer aided design were taught by practicing researchers (as opposed to IT professionals), and the social activities had a very strong knowledge sharing component.
 
-In 2016, the ResBaz conference is going global. On February 1-3, ResBaz events will be held simultaneously at university campuses around the world. Some of these events will be as large as the 3-day Melbourne extravaganza, while others will be as small as a single Software Carpentry workshop. If you're interested in hosting a ResBaz event, these pages have all the help information you need:
+In 2016, the ResBaz conference is going global. On February 1-3, ResBaz events will be held simultaneously at university campuses around the world. Some of these events will be as large as the 3-day Melbourne extravaganza, while others will be as small as a single Software Carpentry workshop. If you're thinking of hosting (or helping at) a ResBaz 2016 event, please get in touch with one of the members of the global ResBaz leadership team (if your region isn't listed, just pick anyone on the team!):
+* [David Flanders](https://twitter.com/dfflanders) (Europe)
+* [Damien Irving](https://twitter.com/drclimate) (Australia)
+* [Bill Mills](https://twitter.com/billdoesphysics) (Americas)
+* [Nick Jones](https://twitter.com/nickdjones) (New Zealand)
+
+These pages also contain a bunch of helpful information:
 * [[Host sites|ResBaz host sites]]
 * [[Ideas for classes|Ideas for classes]]
 * [[Ideas for social activities|Ideas for social activities]]
