@@ -2,6 +2,8 @@ If you're thinking of hosting or helping at ResBaz 2016, please add your name/si
 
 Each site on the list has been assigned a mentor from the global ResBaz leadership team. These mentors will check in with the site hosts once a month to see how preparations are going and to offer any advice/support that they can.
 
+In order to keep the global community in the loop, mentors and hosts will work together to keep their section of the [[progress page|ResBaz progress page]] up-to-date.
+
 | City | Site | Organisation | ResBazador/s (host/s) | Helpers | Mentor |
 | :--- | :----- | :------ | :----- | :---- | :---- |
 | Adelaide, Australia | University of Adelaide | | [Vicky Thomson](https://twitter.com/Vicki_Thomson) | | [David Flanders](https://twitter.com/dfflanders) |
