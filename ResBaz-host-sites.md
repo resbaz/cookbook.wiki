@@ -12,10 +12,9 @@ Each site on the list has been assigned a mentor from the global ResBaz leadersh
 | Melbourne, Australia | University of Melbourne | [Research Platform Services](https://twitter.com/resplat) | [Fiona Tweedie](https://twitter.com/fctweedie) |  | [David Flanders](https://twitter.com/dfflanders) |
 | Norman, Oklahoma | University of Oklahoma | | [Jonah Duckles](https://twitter.com/jduckles) |  | [Bill Mills](https://twitter.com/billdoesphysics)  |
 | Perth, Australia | Curtin University |  | [Raffaella Demichelis](https://twitter.com/raffademichelis), Andrew Rohl | [Amy Whitehead](https://twitter.com/nzwormgirl), [Michael Strack](https://twitter.com/mixtrak) | [Damien Irving](https://twitter.com/drclimate) |
-| Poole, England | Bournemouth University |  | [Julie Northam](https://twitter.com/researchjulie) |  | [Les Carr](https://twitter.com/lescarr) |
-| Southampton, England | University of Southampton | [Software Sustainability Institute](https://twitter.com/softwaresaved) |  |  | [Les Carr](https://twitter.com/lescarr) |
+| Poole, England | Bournemouth University |  | [Julie Northam](https://twitter.com/researchjulie) |  | [David Flanders](https://twitter.com/dfflanders) |
+| Southampton, England | University of Southampton | [Software Sustainability Institute](https://twitter.com/softwaresaved) | [Les Carr](https://twitter.com/lescarr) |  | [David Flanders](https://twitter.com/dfflanders) |
 | Sydney, Australia | University of Sydney | | [Alex Holcombe](https://twitter.com/ceptional) | [Fabian Held](http://twitter.com/fpheld), Westa Domonova | [David Flanders](https://twitter.com/dfflanders) |
 | Sydney, Australia | University of Technology, Sydney |  | [Peter Sefton](https://twitter.com/ptsefton) | [Kaitlyn Lieschke](https://twitter.com/kaitylieschke), [Scott Gleason](https://twitter.com/polescars), [Vince Polito](https://twitter.com/vincepsy) | [David Flanders](https://twitter.com/dfflanders) | 
-
 
 
