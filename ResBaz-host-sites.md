@@ -1,9 +1,3 @@
-If you're thinking of hosting or helping at ResBaz 2016, please get in touch with one of the members of the global ResBaz leadership team (if your region isn't listed, just pick anyone on the team!):
-* [David Flanders](https://twitter.com/dfflanders) (Europe)
-* [Damien Irving](https://twitter.com/drclimate) (Australia)
-* [Bill Mills](https://twitter.com/billdoesphysics) (Americas)
-* [Nick Jones](https://twitter.com/nickdjones) (New Zealand)
-
 The list below shows the status of each of the host sites and gives a link to their progress page (where available) for more details (e.g. details of classes and social events that they're running). Each site has been assigned a mentor from the global leadership team, and these mentors will check in with the site host once a month to see how preparations are going and to offer any advice/support that they can.
 
 | City | Site | Organisation | ResBazador/s (host/s) | Helpers | Mentor | Progress |
