@@ -17,6 +17,7 @@ On 25-26 January, Aleksandra Pawlik, Fiona Tweedie and Damien Irving are running
 | Mapping with CartoDB and TileMill | 2 days | Lachlan Musicman |  |
 | Computer aided design with AutoCAD Inventor | 2 days | Aliza Wajih | |
 | Computer aided design with 3D Slicer | 2 days | Louise van der Werff | |
+| Computer aided design with TinkerCAD | 2 days | Vincent Khau | |
 | Data visualisation with D3.js | 2 days | Isabell Kiral-Kornek | [Here](http://isakiko.github.io/D3-visualising-data/) |
 | Document editing with LaTeX | 1/2 day | Tim Rice | [Here](https://github.com/cryptarch/latex-novice) |
  
