@@ -7,6 +7,7 @@ Each site has been assigned a mentor from the global leadership team. These ment
 | :--- | :----- | :------ | :----- | :---- | :---- | :--- |
 | Adelaide, Australia | University of Adelaide | | [Vicky Thomson](https://twitter.com/Vicki_Thomson) | | [David Flanders](https://twitter.com/dfflanders) | |
 | Auckland, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [John Rugis](https://twitter.com/j_rugis) |  | [Nick Jones](https://twitter.com/nickdjones) | |
+| Boston, Massachusetts | Harvard-Smithsonian Center for Astrophysics | | [Chris Erdmann](https://twitter.com/libcce) | | [Bill Mills](https://twitter.com/billdoesphysics) | | 
 | Brisbane, Australia | Queensland University of Technology | | [Stephanie Bradbury](https://twitter.com/stephbradbury) | [Paula Andrea](https://twitter.com/orchid00) | [Damien Irving](https://twitter.com/drclimate) | |
 | Dunedin, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [John Rugis](https://twitter.com/j_rugis) | [Tom Kelly](https://twitter.com/tomkxy), [James Boocock](https://twitter.com/smilefreaklol)  | [Nick Jones](https://twitter.com/nickdjones) | |
 | Melbourne, Australia | Swinburne University of Technology | | [Arna Karick](https://twitter.com/drarnakarick) | | [Damien Irving](https://twitter.com/drclimate) | |
