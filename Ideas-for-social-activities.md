@@ -16,3 +16,6 @@ At a typical academic conference keynote presenters will talk about their resear
 
 To unwind at the end of a long ResBaz day, the 2015 Melbourne conference showed a screening of the [PhD movie](http://phdmovie.com/), which is a comedy that pokes fun at the frustrating and stressful aspects of the research life.
 
+#### Hack your own stuff sessions
+
+After the formal classes have been run at ResBaz, it's a good idea to give participants the opportunity to work apply the new skills they've learned to their own research. Hack your own stuff sessions can be completely unstructured (i.e. people just work on their own stuff and ask helpers and peers for assistance as need be), or you can ask participants to submit problems they're having in their own research that the entire group can work on.
