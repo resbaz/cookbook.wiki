@@ -4,7 +4,7 @@
 
 #### Lead up events
 
-On 19-20 January, Aleksandra Pawlik and Belinda Weaver are running a Software Carpentry instructor training event at The University of Queensland at the [St Lucia campus](http://www.uq.edu.au/maps/index.html?menu=1). People who want to become accredited Software Carpentry instructors should express interest [here](https://www.surveymonkey.com/s/9YCC3J9).
+On 19-20 January 2016, Aleksandra Pawlik and Belinda Weaver are running a Software Carpentry instructor training event at The University of Queensland at the [St Lucia campus](http://www.uq.edu.au/maps/index.html?menu=1). People who want to become accredited Software Carpentry instructors should express interest [here](https://www.surveymonkey.com/s/9YCC3J9).
 
 #### Classes and social events at ResBaz
 
