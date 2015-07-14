@@ -1,5 +1,5 @@
 **City:** Brisbane, Australia  
-**Site:** TBC  
+**Site:** QUT  
 **Dates:** 1-3 Feb, 2016 
 
 #### Lead up events
