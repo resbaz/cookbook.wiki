@@ -4,7 +4,7 @@
 
 #### Lead up events
 
-On 19-20 January 2016, Aleksandra Pawlik and Belinda Weaver are running a Software Carpentry instructor training event at The University of Queensland at the [St Lucia campus](http://www.uq.edu.au/maps/index.html?menu=1). People who want to become accredited Software Carpentry instructors should express interest [here](https://www.surveymonkey.com/s/9YCC3J9).
+On 19-20 January 2016, Aleksandra Pawlik [Software Sustainability Institute](http://www.software.ac.uk/), UK and Belinda Weaver [QCIF](http://www.qcif.edu.au) are running a Software Carpentry instructor training event at The University of Queensland at the [St Lucia campus](http://www.uq.edu.au/maps/index.html?menu=1). People who want to become accredited Software Carpentry instructors should express interest [here](https://www.surveymonkey.com/s/9YCC3J9).
 
 #### Classes and social events at ResBaz 2016
 
@@ -14,6 +14,6 @@ The tentative plan is to offer a Python workshop, an R workshop and (possibly) a
 
 **City:** Brisbane, Australia  
 **Site:** QUT  
-**Dates:** Friday 23rd October 
+**Dates:** Friday, 23 October 
 
 This session will be run as part of the [eResearch Australasia](http://conference.eresearch.edu.au/) conference in October. As part of the session, a more detailed program of the proposed Feb (1-3) 2016 Brisbane ResBaz will be discussed.
