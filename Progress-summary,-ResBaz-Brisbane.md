@@ -10,10 +10,10 @@ On 19-20 January 2016, Aleksandra Pawlik and Belinda Weaver are running a Softwa
 
 The tentative plan is to offer a Python workshop, an R workshop and (possibly) a Library Carpentry workshop simultaneously on Feb 1-2, followed by a hack day on Feb 3 where the participants from those workshops can bring their own research problems to work on. A more detailed plan will be discussed at/after the "How to make a ResBaz" session at the [eResearch Australasia](http://conference.eresearch.edu.au/) conference in October.
 
+### ResBaz (Lite): How to host/make a ResBaz
+
 **City:** Brisbane, Australia  
 **Site:** QUT  
 **Dates:** Friday 23rd October 
-
-#### ResBaz (Lite): How to host/make a ResBaz
 
 This session will be run as part of the [eResearch Australasia](http://conference.eresearch.edu.au/) conference in October. As part of the session, a more detailed program of the proposed Feb (1-3) 2016 Brisbane ResBaz will be discussed.
