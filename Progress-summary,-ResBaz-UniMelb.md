@@ -20,7 +20,7 @@ On 25-26 January, Aleksandra Pawlik, Fiona Tweedie and Damien Irving are running
 | Computer aided design with TinkerCAD | 2 days | Vincent Khau | |
 | Data visualisation with D3.js | 2 days | Isabell Kiral-Kornek | [Here](http://isakiko.github.io/D3-visualising-data/) |
 | Document editing with LaTeX | 1/2 day | Tim Rice | [Here](https://github.com/cryptarch/latex-novice) |
- 
+| Surveys and spreadsheets | 2 days | Yuandra Ismiraldi | | 
 
 #### Social events at ResBaz
 
@@ -34,8 +34,11 @@ On 25-26 January, Aleksandra Pawlik, Fiona Tweedie and Damien Irving are running
 * "KeyStory" speakers
 * Screening of [PhD Movie 2](https://www.youtube.com/watch?v=yb2y_a7hL5M)
 
-
 #### Accommodation options
 
 * Camping on South Lawn
 * Dorm rooms at University College
+
+#### Host organisations 
+
+Research Platform Services will lead this event. There's a good chance that a new data science institute or Centre of Excellence will be established at Swinburne University of Technology in late 2015, so if this happens they might also come on board as a partner or co-host.
