@@ -2,25 +2,14 @@
 **Site:** Old Arts / South Lawn (hopefully), University of Melbourne  
 **Dates:** 1-3 Feb, 2016 
 
-[Host organisations](#hosts)  
-[Lead up events](#lead_up)  
-[Classes](#classes)  
-[Social events](#social_events)  
-[Accommodation options](#accommodation)  
-[Timeline](#timeline)   
-
-
-<a id="hosts"></a>
 ### Host organisations 
 
 Research Platform Services will lead this event. There's a chance that a new data science institute or Centre of Excellence will be established at Swinburne University of Technology in late 2015, so if this happens they might also come on board as a partner or co-host.
 
-<a id="lead_up"></a>
 ### Lead up events
 
 On 25-26 January, Aleksandra Pawlik and Fiona Tweedie are running an instructor training event at the University of Melbourne. Most of the attendees will become accredited Software Carpentry instructors, however we are going to innovate on the usual Software Carpentry training syllabus to allow for people who teach other topics like computer aided design.
 
-<a id="classes"></a>
 ### Classes at ResBaz
 
 ##### Major streams 
@@ -49,7 +38,6 @@ These electives contain 2-4 hours of content. Participants will select a number 
 | Computer aided design with TinkerCAD | Vincent Khau | |
 | Document editing with LaTeX | Tim Rice | [Here](https://github.com/cryptarch/latex-novice) |
 
-<a id="social_events"></a>
 ### Social events at ResBaz
 
 | Event | Leader     | Description |
@@ -59,13 +47,11 @@ These electives contain 2-4 hours of content. Participants will select a number 
 | "KeyStory" speakers | ???? | Based on the [2015 ResBaz keystory sessions](http://melbourne.resbaz.edu.au/post/109547027889/resbaz-key-stories) |
 | Screening of [PhD Movie 2](https://www.youtube.com/watch?v=yb2y_a7hL5M) | ???? | |
 
-<a id="accommodation"></a>
 ### Accommodation options
 
 * Camping on South Lawn
 * Dorm rooms at University College
 
-<a id="timeline"></a>
 ### Timeline
 
 | Deadline | Milestone | Main people involved |
