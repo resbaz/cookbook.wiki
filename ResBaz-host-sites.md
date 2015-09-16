@@ -4,7 +4,7 @@ Each site has been assigned a mentor from the global leadership team. These ment
 
 
 | City | Site | Organisation | ResBazador/s (host/s) | Helpers | Mentor | Progress |
-| :--- | :----- | :------ | :----- | :---- | :---- | :-1: -- |
+| :--- | :----- | :------ | :----- | :---- | :---- | :---- |
 | Adelaide, Australia | University of Adelaide | | [Vicky Thomson](https://twitter.com/Vicki_Thomson) | | [David Flanders](https://twitter.com/dfflanders) | |
 | Auckland, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [John Rugis](https://twitter.com/j_rugis) |  | [Nick Jones](https://twitter.com/nickdjones) | |
 | Boston, Massachusetts | Harvard-Smithsonian Center for Astrophysics | | [Chris Erdmann](https://twitter.com/libcce) | | [Bill Mills](https://twitter.com/billdoesphysics) | | 
