@@ -18,7 +18,7 @@ When people register for ResBaz, they will be required to select one of these st
 
 | Class | Leader | Teaching materials |
 | :---  | :---   | :----              | 
-| Software Carpentry with Python | ???? | [Here](https://software-carpentry.org/lessons.html) |
+| Software Carpentry with Python | Alistair Walsh | [Here](https://software-carpentry.org/lessons.html) |
 | Software Carpentry with R | Scott Ritchie | [Here](https://software-carpentry.org/lessons.html) |
 | Software Carpentry with MATLAB | Kerry Halupka | [Here](https://software-carpentry.org/lessons.html) |
 | Natural language processing with NLTK | Daniel McDonald | [Here](https://github.com/resbaz/nltk) |
