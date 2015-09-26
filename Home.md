@@ -13,7 +13,6 @@ If you'd like to chat in a more interactive fashion, jump on our [Gitter channel
 There are so many different digital research tools out there today that it would be impossible for any institution to provide a central help desk. Instead, the ResBaz philosophy is to build communities of researchers around common tools so that they can help each other. If you're interested in building a community of researchers in your area, follow these links for tips and advice:
 * [[Community FAQs|Community FAQs]]
 
-<a id="conference"></a>
 ## Starting a ResBaz Conference
 
 The [first ever ResBaz conference](http://melbourne.resbaz.edu.au/ResBaz2015) was held in Melbourne, Australia on 16-18 February 2015. While a typical academic conference focuses on *what* delegates are researching, the ResBaz conference focused on *how* they conduct that research. It turns out that while researchers from different fields usually have little in common in terms of their research results (i.e. the stuff of regular conferences), they often have a lot in common with respect to the digital tools used to generate those results. 
