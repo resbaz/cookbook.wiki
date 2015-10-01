@@ -1,7 +1,7 @@
 Here's a summary of the steps involved in being a host site for ResBaz 2016 (Feb 1-3):
 
-1. Sign up to the ResBaz newsletter to keep up-to-date with the latest news and information
-  * A link to the sign up page is coming soon!
+1. Sign up to the ResBaz newsletter to keep up-to-date with the latest news and information 
+  * This simply involves emailing research.bazaar@gmail.com with the subject line: add me to your list of ResBazadors!
 
 2. Add your site to the list of [[host sites|ResBaz host sites]]
 
