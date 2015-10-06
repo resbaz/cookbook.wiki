@@ -6,4 +6,6 @@
 
 * Library event
 
+* LabArchive (official electronic laboratory notebook of Sydney Uni) demo
+
 ## At UTS
