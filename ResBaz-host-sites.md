@@ -10,7 +10,7 @@ The list below shows the status of each of the host sites and gives a link to th
 | Quito, Ecuador | TBA | [Ecuadorian Research and Entrepreneurship Network](http://www.erenetwork.org/) | [Daniel Pazmino](https://twitter.com/danielpazminov) | | |
 | Hong Kong, China | Kun Hang Group | | [Daniel Ng](mailto:daniel.ng@kunhanggroup.com) | | |
 | Melbourne, Australia | University of Melbourne | [Research Platform Services](https://twitter.com/resplat), Swinburne? | [Fiona Tweedie](https://twitter.com/fctweedie) | [Arna Karick](https://twitter.com/drarnakarick) | [[UniMelb progress|Progress summary, ResBaz UniMelb]] |
-| Norman, Oklahoma | University of Oklahoma | | [Tara Carlisle](https://twitter.com/oudigischolar) |  |  |
+| Norman, Oklahoma | University of Oklahoma | | [Tara Carlisle](https://twitter.com/oudigischolar) | [Jonah Duckles](https://twitter.com/jduckles) |  |
 | Perth, Australia | Curtin University |  | [Raffaella Demichelis](https://twitter.com/raffademichelis), Andrew Rohl | [Amy Whitehead](https://twitter.com/nzwormgirl), [Michael Strack](https://twitter.com/mixtrak) |  |
 | Perth, Australia | University of Western Australia | [iVEC](http://www.ivec.uwa.edu.au/) | Chris Bording |  | |
 | Poole, England | Bournemouth University |  | [Julie Northam](https://twitter.com/researchjulie) |  |  |
