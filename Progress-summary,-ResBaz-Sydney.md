@@ -8,4 +8,6 @@
 
 * LabArchive (official electronic laboratory notebook of Sydney Uni) demo
 
+* Dr. Alice Williamson, on undergrad chemistry open laboratory science?
+
 ## At UTS
