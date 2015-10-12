@@ -10,4 +10,6 @@
 
 * Dr. Alice Williamson, on undergrad chemistry open laboratory science?
 
+* Something growing out of Cumberland's November Research Bazaar 
+
 ## At UTS
