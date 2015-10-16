@@ -60,3 +60,12 @@ These electives contain 2-4 hours of content. Participants will select a number 
 | 30 November | Registrations close | Stream leaders to manage wait list from this point on |
 | 21-22 January | Instructor training | Fiona (co-instructor) |
 | 1-3 February | ResBaz | Everyone!! |
+
+### Coordination team
+
+* Logistics (venue, food, accommodation, etc): Nicole La Mela
+* Website: ????
+* Academic program: Fiona Tweedie, Kerry Halupka, Paul Mignone
+* Social program: Angus Harvey, Dejan Jotanovic
+* Survey and registrations: Yuandra Ismiraldi
+* Instructor training: Fiona Tweedie, Alistair Walsh 
