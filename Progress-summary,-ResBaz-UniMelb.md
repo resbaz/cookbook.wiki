@@ -54,12 +54,12 @@ These electives contain 2-4 hours of content. Participants will select a number 
 
 ### Timeline
 
-| Deadline | Milestone | Main people involved |
-| :---     | :---      | :----                |
-| 1 November | Registrations go live (for ResBaz and instructor training) | |
-| 30 November | Registrations close | Stream leaders to manage wait list from this point on |
-| 21-22 January | Instructor training | Fiona (co-instructor) |
-| 1-3 February | ResBaz | Everyone!! |
+| Deadline | Milestone | 
+| :---     | :---      | 
+| 1 November | Registrations go live (for ResBaz and instructor training) | 
+| 30 November | Registrations close |
+| 21-22 January | Instructor training |
+| 1-3 February | ResBaz |
 
 ### Coordination team
 
