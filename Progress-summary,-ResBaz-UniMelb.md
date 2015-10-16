@@ -63,9 +63,9 @@ These electives contain 2-4 hours of content. Participants will select a number 
 
 ### Coordination team
 
-* Logistics (venue, food, accommodation, etc): Nicole La Mela
-* Website: ????
-* Academic program: Fiona Tweedie, Kerry Halupka, Paul Mignone
-* Social program: Angus Harvey, Dejan Jotanovic
-* Survey and registrations: Yuandra Ismiraldi
-* Instructor training: Fiona Tweedie, Alistair Walsh 
+* **Logistics** (venue, food, accommodation, etc): Nicole La Mela
+* **Website**: ????
+* **Academic program**: Fiona Tweedie, Kerry Halupka, Paul Mignone
+* **Social program**: Angus Harvey, Dejan Jotanovic
+* **Survey and registrations**: Yuandra Ismiraldi
+* **Instructor training**: Fiona Tweedie, Alistair Walsh 
