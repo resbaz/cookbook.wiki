@@ -8,7 +8,7 @@ Research Platform Services will lead this event. There's a chance that a new dat
 
 ### Lead up events
 
-On 25-26 January, Aleksandra Pawlik and Fiona Tweedie are running an instructor training event at the University of Melbourne. Most of the attendees will become accredited Software Carpentry instructors, however we are going to innovate on the usual Software Carpentry training syllabus to allow for people who teach other topics like computer aided design.
+On 21-22 January, Aleksandra Pawlik and Fiona Tweedie are running an instructor training event at the University of Melbourne. Most of the attendees will become accredited Software Carpentry instructors, however we are going to innovate on the usual Software Carpentry training syllabus to allow for people who teach other topics like computer aided design.
 
 ### Classes at ResBaz
 
@@ -55,9 +55,8 @@ These electives contain 2-4 hours of content. Participants will select a number 
 ### Timeline
 
 | Deadline | Milestone | Main people involved |
-| :---     | :---      | :----           |
-| 5 October | Ready for public announcement | Nic (venue, accommodation), Fiona (class timetable), Yuandra? (survey/application form) |
-| 19 October | Registrations go live (for ResBaz and instructor training) | |
+| :---     | :---      | :----                |
+| 1 November | Registrations go live (for ResBaz and instructor training) | |
 | 30 November | Registrations close | Stream leaders to manage wait list from this point on |
-| 25-26 January | Instructor training | Fiona (co-instructor) |
+| 21-22 January | Instructor training | Fiona (co-instructor) |
 | 1-3 February | ResBaz | Everyone!! |
