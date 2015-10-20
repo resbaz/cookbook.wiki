@@ -12,7 +12,8 @@ On 21-22 January, Aleksandra Pawlik and Fiona Tweedie are running an instructor 
 
 ### Registration process
 
-![ResBaz 2016 Melbourne Registration Process](https://drive.google.com/a/yuandraismiraldi.net/file/d/0BxmiR2wgtC8GdWN4NElYWlBYaHc/view)
+Registration Process : 
+https://drive.google.com/a/yuandraismiraldi.net/file/d/0BxmiR2wgtC8GdWN4NElYWlBYaHc/view
 
 **RESBAZ 2016 Template Documents**
 
