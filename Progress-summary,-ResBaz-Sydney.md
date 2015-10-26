@@ -11,7 +11,7 @@ There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Ho
 
 ## Tentative workshop/seminar plans
 
-* Library event
+* Library drop-in events 3 Feb in new space? - data visualisation, GIS, data plans, Lab Archives, using social media, alternate research outputs??
 
 * LabArchive (official electronic laboratory notebook of Sydney Uni) demo
 
