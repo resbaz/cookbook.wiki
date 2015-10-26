@@ -1,4 +1,4 @@
-There is some support from Macquarie, UTS, and Sydney Uni representatives to have it at Sydney Uni
+There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Holcombe) planners to have it at Sydney Uni
 
 ## Firm workshop/seminar plans
 
