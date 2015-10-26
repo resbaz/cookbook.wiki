@@ -17,8 +17,14 @@ There is some support from Macquarie, UTS, and Sydney Uni representatives to hav
 
 * Dr. Alice Williamson, on undergrad chemistry open laboratory science?
 
+## Other ideas
+
+* Intersect 
+
 ## Plenary events
 
-* Plenary breakfast
+* Opening address
+
+* Plenary morning tea
 
 * Pub night
