@@ -2,7 +2,7 @@ There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Ho
 
 ## Firm workshop/seminar plans
 
-* At least two levels of R instruction
+* At least two, likely three levels of R instruction including elements of data management and reproducibility
     * a 1- or 2-day R bootcamp (RStudio only, no shell scripting or version control) taught by Dan Warren (not yet committed).
     * standard R Software Carpentry 2-day bootcamp, taught by Fabian Held and Westa Domenova
     * intermediate R users Software Carpentry, taught by Daniel Falster and Josh Madan of Macquarie Uni
