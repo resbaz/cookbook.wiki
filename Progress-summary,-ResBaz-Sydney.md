@@ -19,6 +19,8 @@ There is some support from Macquarie, UTS, and Sydney Uni representatives to hav
 
 ## Other ideas
 
+* Data management policy and practicalities
+
 * Intersect 
 
 ## Plenary events
