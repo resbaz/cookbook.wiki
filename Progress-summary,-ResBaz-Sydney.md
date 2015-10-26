@@ -21,7 +21,7 @@ There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Ho
 
 * Data management policy and practicalities
 
-* Intersect 
+* Intersect (Excel for researchers?)
 
 ## Plenary events
 
