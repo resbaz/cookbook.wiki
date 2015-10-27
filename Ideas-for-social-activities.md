@@ -19,3 +19,7 @@ To unwind at the end of a long ResBaz day, the 2015 Melbourne conference showed 
 #### Hack your own stuff sessions
 
 After the formal classes have been run at ResBaz, it's a good idea to give participants the opportunity to work apply the new skills they've learned to their own research. Hack your own stuff sessions can be completely unstructured (i.e. people just work on their own stuff and ask helpers and peers for assistance as need be), or you can ask participants to submit problems they're having in their own research that the entire group can work on.
+
+#### A ResBaz traffic light party
+
+Instead of wearing red, yellow or green, attendees wear a sign on their back listing 3 digital tools/skills they know lots about (e.g. Python, Git and Authorea) and a sign on their front with 3 digital tools/skills they'd like to know more about (e.g. databases, D3.js, data licensing). Attendees then go around the room and find people who either want to know about what's on their back or who know something about the things listed on their front. 
