@@ -15,7 +15,4 @@ The list below shows the status of each of the host sites and gives a link to th
 | Perth, Australia | University of Western Australia | [iVEC](http://www.ivec.uwa.edu.au/) | Chris Bording |  | |
 | Poole, England | Bournemouth University |  | [Julie Northam](https://twitter.com/researchjulie) |  |  |
 | Southampton, England | University of Southampton | [Software Sustainability Institute](https://twitter.com/softwaresaved) | [Les Carr](https://twitter.com/lescarr) |  |  |
-| Sydney, Australia | University of Sydney | | [Alex Holcombe](https://twitter.com/ceptional) | [Fabian Held](http://twitter.com/fpheld), [Westa Domonova](https://twitter.com/DomanovaW) | [[Sydney progress|Progress summary, ResBaz Sydney]] |
-| Sydney, Australia | University of Technology, Sydney |  | [Peter Sefton](https://twitter.com/ptsefton) | [Kaitlyn Lieschke](https://twitter.com/kaitylieschke), [Scott Gleason](https://twitter.com/polescars), [Vince Polito](https://twitter.com/vincepsy) | [[Sydney progress|Progress summary, ResBaz Sydney]] |
-
-
+| Sydney, Australia | University of Sydney | University of Sydney, UTS, Macquarie University | [Alex Holcombe](https://twitter.com/ceptional), [Peter Sefton](https://twitter.com/ptsefton), [Daniel Falster](https://twitter.com/adaptive_plant) | [Josh Madin](https://twitter.com/jmadin), [Fabian Held](http://twitter.com/fpheld), [Westa Domonova](https://twitter.com/DomanovaW), [Kaitlyn Lieschke](https://twitter.com/kaitylieschke), [Scott Gleason](https://twitter.com/polescars), [Vince Polito](https://twitter.com/vincepsy) | [[Sydney progress|Progress summary, ResBaz Sydney]] |
