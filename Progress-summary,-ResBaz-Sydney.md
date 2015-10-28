@@ -23,6 +23,8 @@ There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Ho
 
 * Intersect (Excel for researchers?)
 
+* U Wollongong's @BenMarwick et al with Software Carpentry Reproducibility bootcamp - 
+
 ## Plenary events
 
 * Opening address
