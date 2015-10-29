@@ -23,7 +23,8 @@ There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Ho
 
 * Intersect (Excel for researchers?)
 
-* U Wollongong's @BenMarwick et al with Software Carpentry Reproducibility bootcamp - 
+* U Wollongong's @BenMarwick et al with Software Carpentry Reproducibility bootcamp - a la http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science-idigbio/
+http://reproducible-science-curriculum.github.io/2015-05-14-reproducible-science-duke/
 
 ## Plenary events
 
