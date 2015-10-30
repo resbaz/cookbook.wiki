@@ -72,8 +72,10 @@ These electives contain 2-4 hours of content. Participants will select a number 
 
 | Deadline | Milestone | 
 | :---     | :---      | 
-| 1 November | Registrations go live (for ResBaz and instructor training) | 
-| 30 November | Registrations close |
+| 1 November | Applications go live (for ResBaz and instructor training) | 
+| 16 December | Application close |
+| 19 December | Offers made |
+| 7 January | Registrations close|
 | 21-22 January | Instructor training |
 | 1-3 February | ResBaz |
 
