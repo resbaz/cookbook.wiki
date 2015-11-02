@@ -1,6 +1,6 @@
 **City:** Perth, Australia  
 **Site:**  
-**Dates:** 1-3 Feb, 2016 
+**Dates:** 1-3 Feb, 2016 <br>
 Tentative program, subject to changes
 
 <p>
@@ -15,15 +15,18 @@ CV advisor for researchers + panel discussion <br>
 Poster session + AWARE presentation + light refreshment <br>
 </p>
 
-Day – 2
-All day: Python/R (2 parallel sessions)
-Morning& afternoon tea; Lunch
-Social dinner or BBQ, possible Telescope experience
+<p>
+<b>Day – 2</b><br>
+All day: Python/R (2 parallel sessions)<br>
+Morning& afternoon tea; Lunch<br>
+Social dinner or BBQ, possible Telescope experience<br>
+</p>
 
-Day – 3
-Git 
-Morning tea 
-Git 
-Lunch
-Options: Latex/3D data visualization/NLTK/other options... depends on participants interests
-May have parallel sessions 
+<p>
+<b>Day – 3</b><br>
+Git <br>
+Morning tea<br> 
+Git <br>
+Lunch<br>
+Options: Latex/3D data visualization/NLTK/other options... depends on participants interests.May have parallel sessions 
+</p>
