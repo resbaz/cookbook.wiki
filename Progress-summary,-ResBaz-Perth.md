@@ -3,7 +3,7 @@
 **Dates:** 1-3 Feb, 2016  
 Tentative program, subject to change  
 
-### Day – 1
+### Day 1
 * Bash
 * Morning tea 
 * Bash
@@ -13,12 +13,12 @@ Tentative program, subject to change
 * CV advisor for researchers + panel discussion
 * Digital Toolbox Poster session + AWARE presentation + light refreshment
 
-### Day – 2
+### Day 2
 * All day: Python/R (2 parallel sessions)
 * Morning & afternoon tea; Lunch
 * Social dinner or BBQ, possible Telescope experience
 
-### Day – 3
+### Day 3
 * Git
 * Morning tea
 * Git
