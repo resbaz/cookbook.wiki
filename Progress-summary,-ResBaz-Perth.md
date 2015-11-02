@@ -12,7 +12,7 @@ Lunch<br>
 Social media in research + questions<br>
 Afternoon tea<br>
 CV advisor for researchers + panel discussion <br>
-Poster session + AWARE presentation + light refreshment <br>
+Digital Toolbox Poster session + AWARE presentation + light refreshment <br>
 </p>
 
 <p>
