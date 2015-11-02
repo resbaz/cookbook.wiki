@@ -1,8 +1,7 @@
 **City:** Perth, Australia   
-**Site:**  Learning Link, Murdoch University  
+**Site:** [Learning Link, Murdoch University](https://goo.gl/maps/qdBUwHBvEbx)  
 **Dates:** 1-3 Feb, 2016  
 Tentative program, subject to change  
-
 
 ### Day – 1
 * Bash
