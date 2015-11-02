@@ -4,7 +4,7 @@
 Tentative program, subject to changes
 
 <p>
-Day – 1<br>
+<b>Day – 1</b><br>
 Bash <br>
 Morning tea<br> 
 Bash <br>
