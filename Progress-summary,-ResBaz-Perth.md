@@ -1,6 +1,5 @@
 **City:** Perth, Australia  
 **Site:**  Learning Link, Murdoch University
-
 **Dates:** 1-3 Feb, 2016 <br>
 Tentative program, subject to change
 
