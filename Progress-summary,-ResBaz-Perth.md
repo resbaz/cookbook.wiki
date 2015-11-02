@@ -3,15 +3,17 @@
 **Dates:** 1-3 Feb, 2016 
 Tentative program, subject to changes
 
-Day – 1
-Bash 
-Morning tea 
-Bash 
-Lunch
-Social media in research + questions
-Afternoon tea
-CV advisor for researchers + panel discussion 
-Poster session + AWARE presentation + light refreshment
+<p>
+Day – 1<br>
+Bash <br>
+Morning tea<br> 
+Bash <br>
+Lunch<br>
+Social media in research + questions<br>
+Afternoon tea<br>
+CV advisor for researchers + panel discussion <br>
+Poster session + AWARE presentation + light refreshment <br>
+</p>
 
 Day – 2
 All day: Python/R (2 parallel sessions)
