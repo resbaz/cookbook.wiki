@@ -1,7 +1,7 @@
 **City:** Perth, Australia   
 **Site:** [Learning Link, Murdoch University](https://goo.gl/maps/qdBUwHBvEbx)  
 **Dates:** 1-3 Feb, 2016  
-Tentative program, subject to change  
+Tentative program, subject to change 
 
 ### Day 1
 * Bash
@@ -23,4 +23,4 @@ Tentative program, subject to change
 * Morning tea
 * Git
 * Lunch
-* Options: Latex/3D data visualization/NLTK/other options... depends on participants interests.May have parallel sessions 
+* Options: Latex/3D data visualization/NLTK/other options... depends on participants interests. May have parallel sessions.
