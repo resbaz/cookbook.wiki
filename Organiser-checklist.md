@@ -16,7 +16,7 @@ Here's a summary of the steps involved in being a host site for ResBaz 2016 (Feb
 5. Integrate your registration process with the ResBaz survey
   * Each site will manage its own registrations using a platform like Google Forms or Eventbrite (check out the [Melbourne registration form](http://go.unimelb.edu.au/2ura) as an example)
   * We ask that all sites require their applicants to enter a code in order to complete their application. That code can be obtained by completing the global ResBaz survey (i.e. the final page of the survey tells you what the code is): http://go.unimelb.edu.au/4ura 
-  * The global survey asks a range of questions about the digital tools people use and how they use them. The results will be made available to all ResBaz organisers.
+  * The global survey asks a range of questions about the digital tools people use and how they use them. The results will be made available to all ResBaz organisers in two stages. You'll get the responses from all the people who applied to attend your local ResBaz event prior to Feb 1-3 (i.e. so that you can use that information to tailor your classes to the needs and skill level of your audience), and then after the event the anonymised responses from everyone who completed the survey will be made available to those interesting in doing some analysis of those data.  
 
 
 If you have any questions about running your ResBaz event, the best place go is the ResBaz [Gitter channel](http://melbourne.resbaz.edu.au/post/113825220654/join-us-on-gitter). Alternatively, you can tweet us [@ResBaz](https://twitter.com/ResBaz) or email research.bazaar@gmail.com.
