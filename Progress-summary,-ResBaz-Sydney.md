@@ -13,7 +13,7 @@ There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Ho
 
 * Excel for Researchers, provided by Intersect NSW 
 
-* Regular expressions tutorial, provided by Intersect NSW
+* 3-hour Regular expressions text-mining tutorial, provided by Intersect NSW
 
 ## Tentative workshop/seminar plans
 
