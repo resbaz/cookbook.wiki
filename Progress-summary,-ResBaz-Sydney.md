@@ -9,19 +9,19 @@ There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Ho
 
 * Something growing out of Cumberland's November Research Bazaar 
 
+* Library drop-in events 3 Feb in new space - data visualisation, GIS, data plans, Lab Archives demo, using social media, alternate research outputs??
+
+* Excel for Researchers, provided by Intersect NSW 
+
+* Regular expressions tutorial, provided by Intersect NSW
+
 ## Tentative workshop/seminar plans
-
-* Library drop-in events 3 Feb in new space? - data visualisation, GIS, data plans, Lab Archives, using social media, alternate research outputs??
-
-* LabArchive (official electronic laboratory notebook of Sydney Uni) demo
 
 * Dr. Alice Williamson, on undergrad chemistry open laboratory science?
 
 ## Other ideas
 
 * Data management policy and practicalities
-
-* Intersect (Excel for researchers?)
 
 * U Wollongong's @BenMarwick et al with Software Carpentry Reproducibility bootcamp - a la http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science-idigbio/
 http://reproducible-science-curriculum.github.io/2015-05-14-reproducible-science-duke/
