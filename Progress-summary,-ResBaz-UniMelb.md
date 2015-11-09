@@ -40,18 +40,25 @@ When people register for ResBaz, they will be required to select one of these st
 | Natural language processing with NLTK | Daniel McDonald | [Here](https://github.com/resbaz/nltk) |
 | Mapping with CartoDB and TileMill | Lachlan Musicman |  |
 | Computer aided design with AutoCAD Inventor | Aliza Wajih | |
+| Computer aided design with 3D Slicer & Fusion 360 | Louise van der Werff & Vincent Khau |
 | Data visualisation with D3.js | Isabell Kiral-Kornek | [Here](http://isakiko.github.io/D3-visualising-data/) |
 | Surveys and spreadsheets | Yuandra Ismiraldi | | 
 
 ##### Elective classes
 
-These electives contain 2-4 hours of content. Participants will select a number of elective classes to attend on the third day of the event. 
+These electives contain 1.5 -3 hours of content. Participants will select a number of elective classes to attend on the third day of the event. 
 
 | Class | Leader     | Teaching materials |
 | :---  | :---       | :----              | 
 | Research collections with Omeka | Fiona Tweedie | |
-| Computer aided design with 3D Slicer | Louise van der Werff | |
-| Computer aided design with TinkerCAD | Vincent Khau | |
+| Network visualisation with Gephi | Meredith McCullough |
+| Python extension: Psychopy | Alistair Walsh |
+| Scraping web data | Yuandra Ismiraldi |
+| Managing your references | TBC |
+| Social media for researchers | Dejan Jotonavic |
+| Introduction to virtual machines | Lachlan Musicman |
+| Introduction to databases | TBC |
+| Understanding research impact | TBC |
 | Document editing with LaTeX | Tim Rice | [Here](https://github.com/cryptarch/latex-novice) |
 
 ### Social events at ResBaz
@@ -77,6 +84,7 @@ These electives contain 2-4 hours of content. Participants will select a number 
 | 19 December | Offers made |
 | 7 January | Registrations close|
 | 21-22 January | Instructor training |
+| 22 January | Posters due |
 | 1-3 February | ResBaz |
 
 ### Coordination team
