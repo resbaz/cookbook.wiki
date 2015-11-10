@@ -7,13 +7,16 @@ There is some support from Macquarie (Falster), UTS (Sefton), and Sydney Uni (Ho
     * standard R Software Carpentry 2-day bootcamp, taught by Fabian Held and Westa Domenova
     * intermediate R users Software Carpentry, taught by Daniel Falster and Josh Madan of Macquarie Uni
 
+* Excel Fu (Microsoft Excel for Researchers)
+    * 1-day workshop on day 1
+    * 1-day workshop on day 2
+
+* 3-hour Regular expressions text-mining tutorial, provided by Intersect NSW (Day 3?)
+
 * Something growing out of Cumberland's November Research Bazaar 
 
 * Library drop-in events 3 Feb in new space - data visualisation, GIS, data plans, Lab Archives demo, using social media, alternate research outputs??
 
-* Excel for Researchers, provided by Intersect NSW 
-
-* 3-hour Regular expressions text-mining tutorial, provided by Intersect NSW
 
 ## Tentative workshop/seminar plans
 
