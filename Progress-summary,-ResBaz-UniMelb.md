@@ -52,9 +52,7 @@ Interested to make your own local ResBaz site ? Do so in 4 simple steps
 
 1. The general form will always be prospective applications -> global form -> local form -> any specific registration method that you want
 
-2. The Global form will be used for ALL LOCAL RESBAZ Sites. Please ask your prospective applicants to fill out the global form in here [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura). 
-
-If you are an organiser of ResBaz local site, contact [Yuandra Ismiraldi](https://twitter.com/iniandra) for form data access
+2. The Global form will be used for ALL LOCAL RESBAZ Sites. Please ask your prospective applicants to fill out the global form in here [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura). If you are an organiser of ResBaz local site, contact [Yuandra Ismiraldi](https://twitter.com/iniandra) for form data access
 
 3. Make your own local form and (maybe) poster template by MAKING A COPY of the template documents. DO NOT EDIT the documents itself, so that other people can use the document too. Please be nice :) 
 
