@@ -10,21 +10,64 @@ Research Platform Services will lead this event. There's a chance that a new dat
 
 On 21-22 January, Aleksandra Pawlik and Fiona Tweedie are running an instructor training event at the University of Melbourne. Most of the attendees will become accredited Software Carpentry instructors, however we are going to innovate on the usual Software Carpentry training syllabus to allow for people who teach other topics like computer aided design.
 
-### Registration process
+### Registration & Timeline (For general attendees)
+
+Research Bazaar 2016 Conference Global Structure
+![Research Bazaar 2016 Conference Global Structure](https://github.com/resbaz/cookbook/blob/master/images/ResBaz_ResConf_2016.png)
+
+The Research Bazaar 2016 Conference will be held in various locations around the world (defined as "Local Site"). Some of site including Melbourne (Unimelb), Brisbane, Perth, and Sydney.
 
 Registration Process : 
 ![ResBaz 2016 Registration Process](https://github.com/resbaz/cookbook/blob/master/images/ResBaz_ResConf_Registration_Process.png)
 
+**The registration process for Research Bazaar conference consisted of 6 simple steps **
+
+1. Fill out the ResBaz 2016 Global Pre-Assessment survey [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura)
+2. Go to [http://www.resbaz.com](http://www.resbaz.com) and choose the local site that you want to attend
+3. Fill in the ResBaz registration form for the local ResBaz site (ex. for Melbourne the link is [http://go.unimelb.edu.au/2ura](http://go.unimelb.edu.au/2ura))
+4. Wait for acceptance email and further instructions
+5. Fill in the eventbrite form to confirm your attendance and submit your poster profile (details will be in the acceptance email)
+6. Come and Enjoy ResBaz in 1-3 February 2016 ! :)
+
+** Timeline **
+
+| Deadline | Milestone | 
+| :---     | :---      | 
+| 1 November | Applications go live (for ResBaz and instructor training) | 
+| 16 December | Application close |
+| 19 December | Offers made |
+| 7 January | Registrations close|
+| 21-22 January | Instructor training |
+| 22 January | Posters due |
+| 1-3 February | ResBaz |
+
+### For ResBaz Sites Organisers
+
+**Instructions on how to create your own local ResBaz site**
+
+Interested to make your own local ResBaz site ? Do so in 4 simple steps 
+
+1. The general form will always be prospective applications -> global form -> local form -> any specific registration method that you want
+2. The Global form will be used for ALL LOCAL RESBAZ Sites. Please ask your prospective applicants to fill out the global form in here [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura). 
+If you are an organiser of ResBaz local site, contact [Yuandra Ismiraldi](https://twitter.com/iniandra) for form data access
+3. Make your own local form and (maybe) poster template by MAKING A COPY of the template documents. DO NOT EDIT the documents itself, so that other people can use the document too. Please be nice :) 
+4. Add your local site to the ResBaz website [http://www.resbaz.com](http://www.resbaz.com). Contact [Pippa Karoly](https://twitter.com/pjkaroly)
+
 **RESBAZ 2016 Template Documents**
 
-ResBaz Global Form (Draft) : https://docs.google.com/a/yuandraismiraldi.net/forms/d/1LJRyIKauqEUvWcWTCncFf5hT3Obhh_onzOzr67XdzfY/viewform
+NOTE : INSTRUCTION FOR OTHER ORGANISERS THAT WANT TO USE THE TEMPLATE DOCUMENTS
+1. Open one of the template documents below
+2. Make a copy of the document (File -> make a copy)
+3. Edit the edited copy and make it your own. You can then send the link of this copied document as your local site document
 
-ResBaz Local Form Melbourne (Draft) : 
-https://docs.google.com/a/yuandraismiraldi.net/forms/d/1DlAzap9nwXtpqfQCgVfgOQ3NcQYPJ1y7-DmIRPqhliI/viewform
+ResBaz Global Form (FINAL) : 
+http://go.unimelb.edu.au/d4ja
 
-ResBaz Melbourne Poster Template : 
-https://docs.google.com/presentation/d/1TQ9uGWmXRzyEes39VL5zlwPC4KSi37fe4Bz3wTJ382U/edit?usp=sharing
+ResBaz Local Form Melbourne (FINAL) : 
+http://go.unimelb.edu.au/t4ja
 
+ResBaz Melbourne Poster Template (FINAL) : 
+http://go.unimelb.edu.au/v4ja
 
 ### Classes at ResBaz
 
@@ -73,18 +116,6 @@ These electives contain 1.5 -3 hours of content. Participants will select a numb
 
 * Camping on South Lawn
 * Dorm rooms at University College
-
-### Timeline
-
-| Deadline | Milestone | 
-| :---     | :---      | 
-| 1 November | Applications go live (for ResBaz and instructor training) | 
-| 16 December | Application close |
-| 19 December | Offers made |
-| 7 January | Registrations close|
-| 21-22 January | Instructor training |
-| 22 January | Posters due |
-| 1-3 February | ResBaz |
 
 ### Coordination team
 
