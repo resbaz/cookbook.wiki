@@ -105,7 +105,7 @@ These electives contain 1.5 -3 hours of content. Participants will select a numb
 | Network visualisation with Gephi | Meredith McCullough |
 | Python extension: Psychopy | Alistair Walsh |
 | Managing your references | TBC |
-| Social media for researchers | Dejan Jotonavic |
+| Social media for researchers | Dejan Jotanovic |
 | Introduction to virtual machines | Lachlan Musicman |
 | Introduction to databases | TBC |
 | Understanding research impact | TBC |
