@@ -13,7 +13,7 @@ On 21-22 January, Aleksandra Pawlik and Fiona Tweedie are running an instructor 
 ### Registration process
 
 Registration Process : 
-https://drive.google.com/a/yuandraismiraldi.net/file/d/0BxmiR2wgtC8GdWN4NElYWlBYaHc/view
+![ResBaz 2016 Registration Process](https://github.com/resbaz/cookbook/blob/master/images/ResBaz_ResConf_Registration_Process.png)
 
 **RESBAZ 2016 Template Documents**
 
