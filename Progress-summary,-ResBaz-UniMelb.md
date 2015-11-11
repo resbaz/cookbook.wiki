@@ -61,8 +61,11 @@ Interested to make your own local ResBaz site ? Do so in 4 simple steps
 **RESBAZ 2016 Template Documents**
 
 **NOTE : INSTRUCTION FOR OTHER ORGANISERS THAT WANT TO USE THE TEMPLATE DOCUMENTS**
+
 1. Open one of the template documents below
+
 2. Make a copy of the document (File -> make a copy)
+
 3. Edit the edited copy and make it your own. You can then send the link of this copied document as your local site document
 
 **ResBaz Global Form (FINAL)** : 
