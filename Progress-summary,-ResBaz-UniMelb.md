@@ -17,7 +17,7 @@ On 21-22 January, Aleksandra Pawlik and Fiona Tweedie are running an instructor 
 
 The Research Bazaar 2016 Conference will be held in various locations around the world (defined as "Local Site"). Some of site including Melbourne (Unimelb), Brisbane, Perth, and Sydney.
 
-**Registration Process **
+**Registration Process**
 ![ResBaz 2016 Registration Process](https://github.com/resbaz/cookbook/blob/master/images/ResBaz_ResConf_Registration_Process.png)
 
 **The registration process for Research Bazaar conference consisted of 6 simple steps**
@@ -51,7 +51,7 @@ Interested to make your own local ResBaz site ? Do so in 4 simple steps :+1:
 2. The Global form will be used for ALL LOCAL RESBAZ Sites. Please ask your prospective applicants to fill out the global form in here [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura). 
 If you are an organiser of ResBaz local site, contact [Yuandra Ismiraldi](https://twitter.com/iniandra) for form data access
 3. Make your own local form and (maybe) poster template by MAKING A COPY of the template documents. DO NOT EDIT the documents itself, so that other people can use the document too. Please be nice :) 
-4. Add your local site to the ResBaz website [http://www.resbaz.com](http://www.resbaz.com). Contact [Pippa Karoly](https://twitter.com/pjkaroly)
+4. Add your local site to the ResBaz website [http://www.resbaz.com](http://www.resbaz.com). Contact [Pippa Karoly](https://twitter.com/pjkaroly) for instructions how to do so.
 
 **RESBAZ 2016 Template Documents**
 
