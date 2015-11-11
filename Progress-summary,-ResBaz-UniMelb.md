@@ -12,15 +12,15 @@ On 21-22 January, Aleksandra Pawlik and Fiona Tweedie are running an instructor 
 
 ### Registration & Timeline (For general attendees)
 
-Research Bazaar 2016 Conference Global Structure
+**Research Bazaar 2016 Conference Global Structure**
 ![Research Bazaar 2016 Conference Global Structure](https://github.com/resbaz/cookbook/blob/master/images/ResBaz_ResConf_2016.png)
 
 The Research Bazaar 2016 Conference will be held in various locations around the world (defined as "Local Site"). Some of site including Melbourne (Unimelb), Brisbane, Perth, and Sydney.
 
-Registration Process : 
+**Registration Process **
 ![ResBaz 2016 Registration Process](https://github.com/resbaz/cookbook/blob/master/images/ResBaz_ResConf_Registration_Process.png)
 
-**The registration process for Research Bazaar conference consisted of 6 simple steps **
+**The registration process for Research Bazaar conference consisted of 6 simple steps**
 
 1. Fill out the ResBaz 2016 Global Pre-Assessment survey [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura)
 2. Go to [http://www.resbaz.com](http://www.resbaz.com) and choose the local site that you want to attend
@@ -29,7 +29,7 @@ Registration Process :
 5. Fill in the eventbrite form to confirm your attendance and submit your poster profile (details will be in the acceptance email)
 6. Come and Enjoy ResBaz in 1-3 February 2016 ! :)
 
-** Timeline **
+**Timeline**
 
 | Deadline | Milestone | 
 | :---     | :---      | 
@@ -45,7 +45,7 @@ Registration Process :
 
 **Instructions on how to create your own local ResBaz site**
 
-Interested to make your own local ResBaz site ? Do so in 4 simple steps 
+Interested to make your own local ResBaz site ? Do so in 4 simple steps :+1: 
 
 1. The general form will always be prospective applications -> global form -> local form -> any specific registration method that you want
 2. The Global form will be used for ALL LOCAL RESBAZ Sites. Please ask your prospective applicants to fill out the global form in here [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura). 
@@ -55,19 +55,19 @@ If you are an organiser of ResBaz local site, contact [Yuandra Ismiraldi](https:
 
 **RESBAZ 2016 Template Documents**
 
-NOTE : INSTRUCTION FOR OTHER ORGANISERS THAT WANT TO USE THE TEMPLATE DOCUMENTS
+**NOTE : INSTRUCTION FOR OTHER ORGANISERS THAT WANT TO USE THE TEMPLATE DOCUMENTS**
 1. Open one of the template documents below
 2. Make a copy of the document (File -> make a copy)
 3. Edit the edited copy and make it your own. You can then send the link of this copied document as your local site document
 
-ResBaz Global Form (FINAL) : 
-http://go.unimelb.edu.au/d4ja
+**ResBaz Global Form (FINAL)** : 
+[http://go.unimelb.edu.au/d4ja](http://go.unimelb.edu.au/d4ja)
 
-ResBaz Local Form Melbourne (FINAL) : 
-http://go.unimelb.edu.au/t4ja
+**ResBaz Local Form Melbourne (FINAL)** : 
+[http://go.unimelb.edu.au/t4ja](http://go.unimelb.edu.au/t4ja)
 
-ResBaz Melbourne Poster Template (FINAL) : 
-http://go.unimelb.edu.au/v4ja
+**ResBaz Melbourne Poster Template (FINAL)** : 
+[http://go.unimelb.edu.au/v4ja](http://go.unimelb.edu.au/v4ja)
 
 ### Classes at ResBaz
 
