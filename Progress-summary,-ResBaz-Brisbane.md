@@ -8,5 +8,5 @@ On 18-19 January 2016, Aleksandra Pawlik ([Software Sustainability Institute](ht
 
 #### Classes and social events at ResBaz 2016
 
-The tentative plan is to offer a Software Carpentry workshop featuring R at QUT on 1-2 February, as well as module 1 of  Library Carpentry on the afternoon of Tuesday 2 February. On Wednesday, 3 February, there will be a Software Credit seminar in the morning (more details to come), followed by a triple hacky hour where participants from earlier workshops can bring their own research problems to work on. Also at the hacky hour will be helper stalls and lightning talks covering a ranger of issues.
+The tentative plan is to offer a Software Carpentry workshop featuring R at QUT on 1-2 February, as well as module 1 of  Library Carpentry in the afternoon of Tuesday 2 February. On Wednesday, 3 February, there will be a Software Credit seminar in the morning (more details to come), followed by a triple hacky hour where participants from earlier workshops can bring their own research problems to work on. Also at the hacky hour will be helper stalls and lightning talks covering a ranger of issues.
 
