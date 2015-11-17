@@ -1,6 +1,10 @@
 **City:** Perth, Australia   
+
 **Site:** [Learning Link, Murdoch University](https://goo.gl/maps/qdBUwHBvEbx)  
-**Dates:** 1-3 Feb, 2016  
+
+**Dates:** 1-3 Feb, 2016
+
+**Organised by:** [AWARE](http://www.waresearch.com) and [CIC](http://computation.curtin.edu.au)
 
 Tentative program, subject to change 
 
