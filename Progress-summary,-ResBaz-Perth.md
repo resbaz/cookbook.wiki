@@ -20,7 +20,7 @@ Tentative program, subject to change
 ### Day 2
 | Time  | Activity                                            |
 | ----- | --------------------------------------------------- |
-| 9:30  | Programming with Python **or** Programming with R                    |
+| 9:30  | Programming with Python **or** Programming with R   |
 | 11:00 | Morning Coffee                                      |
 | 11:15 | Programming with ... (ctd)                          |
 | 13:00 | Lunch                                               |
@@ -30,10 +30,13 @@ Tentative program, subject to change
 | 17:30 | Social dinner or BBQ, possible Telescope experience |
 
 ### Day 3
-| Time  | Activity                                                                                                                       |
-| ----- | ------------------------------------------------------------------------------------ |
-| 9:30  | Version Control with Git                                                                                                       | 11:00 | Morning Coffee                                                                                                                 | 11:15 | Version Control with Git (ctd)                                                                                                 | 13:00 | Lunch                                                                                                                          | 14:00 | Choose one of: <ul><li>Document editing with LaTeX</li><li>Visualizing your data on the web using D3</li>
-<li>Natural language processing with NLTK</li></ul>   |
-| 15:30 | Afternoon Tea                                                                                                                  |
-| 16:00 | Option (ctd)                                                                                                                   |
-| 15:00 | Finish                                                                                                                         |
+| Time  | Activity                       |
+| ----- | ------------------------------ |
+| 9:30  | Version Control with Git       |
+| 11:00 | Morning Coffee                 |
+| 11:15 | Version Control with Git (ctd) |
+| 13:00 | Lunch                          |
+| 14:00 | Choose one of: <ul><li>Document editing with LaTeX</li><li>Visualizing your data on the web using D3</li><li>Natural language processing with NLTK</li></ul>               |
+| 15:30 | Afternoon Tea                  |
+| 16:00 | Option (ctd)                   |
+| 15:00 | Finish                         |
