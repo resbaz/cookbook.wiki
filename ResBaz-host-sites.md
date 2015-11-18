@@ -3,10 +3,10 @@ The list below shows the status of each of the host sites and gives a link to th
 | City | Site | Organisation | ResBazador/s (host/s) | Helpers | Progress |
 | :--- | :----- | :------ | :----- | :---- | :---- |
 | Adelaide, Australia | University of Adelaide | | [Vicky Thomson](https://twitter.com/Vicki_Thomson) | | |
-| Auckland, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [John Rugis](https://twitter.com/j_rugis) | | |
+| Auckland, New Zealand | University of Auckland | [NeSI](https://twitter.com/nesi_nz), others TBC | [John Rugis](https://twitter.com/j_rugis) | | |
 | Boston, Massachusetts | Harvard-Smithsonian Center for Astrophysics | | [Chris Erdmann](https://twitter.com/libcce) | | | 
 | Brisbane, Australia | Queensland University of Technology | | [Stephanie Bradbury](https://twitter.com/stephbradbury), [Belinda Weaver](https://twitter.com/cloudaus) | Martin Borchert, [Paula Andrea Martinez](https://twitter.com/orchid00), [Mitch Stanton-Cook](https://twitter.com/mscook) | [[Brisbane progress|Progress summary, ResBaz Brisbane]] |
-| Dunedin, New Zealand | TBC | [NeSI](https://twitter.com/nesi_nz), others TBC | [Sung Bae](https://twitter.com/sungeunbae_nz) | [Tom Kelly](https://twitter.com/tomkxy), [James Boocock](https://twitter.com/smilefreaklol)  |[Dunedin progress|Progress summary, ResBaz Dunedin]] |
+| Dunedin, New Zealand | University of Otago | [NeSI](https://twitter.com/nesi_nz), others TBC | [Sung Bae](https://twitter.com/sungeunbae_nz) | [Tom Kelly](https://twitter.com/tomkxy), [James Boocock](https://twitter.com/smilefreaklol)  |[Dunedin progress|Progress summary, ResBaz Dunedin]] |
 | Quito, Ecuador | TBA | [Ecuadorian Research and Entrepreneurship Network](http://www.erenetwork.org/) | [Daniel Pazmino](https://twitter.com/danielpazminov) | | |
 | Hong Kong, China | Kun Hang Group | | [Daniel Ng](mailto:daniel.ng@kunhanggroup.com) | | |
 | Melbourne, Australia | University of Melbourne | [Research Platform Services](https://twitter.com/resplat), Swinburne? | [Fiona Tweedie](https://twitter.com/fctweedie) | [Arna Karick](https://twitter.com/drarnakarick) | [[UniMelb progress|Progress summary, ResBaz UniMelb]] |
