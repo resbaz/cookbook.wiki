@@ -13,6 +13,7 @@ The tentative plan is to offer a 'jumbo' Software Carpentry workshop featuring t
 There will be a digital toolbox poster session, a knowledge bazaar and lots of social activities. [Suggest an activity](http://bit.ly/1QKUL2d). 
 
 **Who should come?**
+
 &ndash; Early career researchers
 
 &ndash; Research Higher Degree students
