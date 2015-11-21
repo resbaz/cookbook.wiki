@@ -1,4 +1,4 @@
-Here's a summary of the steps involved in being a host site for ResBaz 2016 (Feb 1-3):
+Here's a summary of the steps involved in being a host site for ResBaz 2016:
 
 1. Sign up to the ResBaz newsletter to keep up-to-date with the latest news and information 
   * This simply involves emailing research.bazaar@gmail.com with the subject line: "add me to your list of ResBazadors!"
@@ -10,7 +10,7 @@ Here's a summary of the steps involved in being a host site for ResBaz 2016 (Feb
   * Many sites around the world are also creating progress pages on the wiki to share the details of their event with the wider community. The [[Brisbane page|Progress summary, ResBaz Brisbane]] is a good example of a small ResBaz event for first time organisers, while the [[Melbourne page|Progress summary, ResBaz UniMelb]] shows just how big you can go!
 
 4. Advertise your event
-  * The main [ResBaz website](https://2016-02-01.resbaz.com/) has a map with pins corresponding to each of the host sites. If you click on those pins they'll take you to the dedicated webpage for that site.
+  * The main [ResBaz website](https://feb2016.resbaz.com/) has a map with pins corresponding to each of the host sites. If you click on those pins they'll take you to the dedicated webpage for that site.
   * To create and launch your own site page, head to [this GitHub repository](https://github.com/resbaz/resbaz-2016-02-01) which hosts the source code for the website. The README has instructions for creating site pages.
 
 5. Sort out your local registration process
