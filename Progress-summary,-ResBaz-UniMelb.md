@@ -82,10 +82,25 @@ These electives contain 1.5 -3 hours of content. Participants will select a numb
 
 | Event | Leader     | Description |
 | :---  | :---       | :----       | 
-| Knowledge Bazaar | ???? | Short informative talks from "guru" participants, exhibitors, fun and games (e.g. card games, board games). Based on the [ResBaz 2015 Knowledge Bazaar](http://melbourne.resbaz.edu.au/post/108390948129/look-whos-coming-to-the-bazaar) |
-| Digital toolbox poster session | ???? | Based on the [2015 ResBaz poster session](http://melbourne.resbaz.edu.au/post/108054124634/the-resbaz-poster-session-with-a-difference) |
-| "KeyStory" speakers | ???? | Based on the [2015 ResBaz keystory sessions](http://melbourne.resbaz.edu.au/post/109547027889/resbaz-key-stories) |
-| Screening of [PhD Movie 2](https://www.youtube.com/watch?v=yb2y_a7hL5M) | ???? | |
+| *Sunday* | | |
+| Pub quiz | Kerry, Tim, Vince | |
+| Tents | Yamni, Sonia | |
+| *Monday* | | |
+| Speed friending | Kim, Meredith | |
+| Treasure hunt | Angus, Pippa, Yuandra | |
+| Walk the plank | Dejan, Errol | |
+| Research improv | Yamni, Dan | |
+| *Tuesday* | | |
+| Guru talks | Sonia, Tim, Louise | |
+| Maker space | Yuandra, Aliza | |
+| Nerd Nite | Dejan, Isabell, Scott | |
+| Party | Angus, Alistair | |
+| *Wednesday* | | |
+| Awards ceremony | Meredith, Vince | |
+| Poster session | Kim, Errol, Damien | |
+| Group photo | Sonia, Nicole | |
+| *General* | | |
+| Relaxation activities | Paul, Louise, Aliza | Yoga, board games, etc |
 
 ### Accommodation options
 
