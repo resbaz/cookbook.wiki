@@ -4,7 +4,7 @@
 
 **Dates:** 1-3 Feb, 2016
 
-**Organised by:** [AWARE](http://www.waresearch.com) and [CIC](http://computation.curtin.edu.au)
+**Organised by:** [CIC](http://computation.curtin.edu.au) and [AWARE](http://www.waresearch.com)
 
 Tentative program, subject to change 
 
