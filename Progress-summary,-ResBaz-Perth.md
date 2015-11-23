@@ -22,9 +22,9 @@ Tentative program, subject to change
 | 17:30 | Digital Toolbox Poster session + light refreshment | |
 
 ### Day 2
-| Time  | Activity                                            |
-| ----- | --------------------------------------------------- |
-| 9:30  | Programming with Python **or** Programming with R   |
+| Time  | Activity                                            | Leader(s)          |
+| ----- | --------------------------------------------------- | ------------------ |
+| 9:30  | Programming with Python **or** Programming with R   | Andrew Rohl, Philipp Bayer, Rafaella Demichelis, TBC |
 | 11:00 | Morning Coffee                                      |
 | 11:15 | Programming with ... (ctd)                          |
 | 13:00 | Lunch                                               |
