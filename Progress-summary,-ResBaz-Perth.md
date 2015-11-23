@@ -9,17 +9,17 @@
 Tentative program, subject to change 
 
 ### Day 1
-| Time  | Activity                                           |
-| ----- | -------------------------------------------------- |
-| 9:30  | The Unix Shell                                     |
-| 11:00 | Morning Coffee                                     |
-| 11:15 | The Unix Shell (ctd)                               |
-| 13:00 | Lunch                                              |
-| 14:00 | Social Media in Research                           |
-| 15:30 | Afternoon Tea                                      |
-| 16:00 |  AWARE presentation                                |
-| 16:15 | CV advice (presentation + panel session)           |
-| 17:30 | Digital Toolbox Poster session + light refreshment |
+| Time  | Activity                                           | Leader(s)          |
+| ----- | -------------------------------------------------- | ------------------ |
+| 9:30  | The Unix Shell                                     | Andrew Rohl, Philipp Bayer |
+| 11:00 | Morning Coffee                                     | |
+| 11:15 | The Unix Shell (ctd)                               | Rafaella Demichelis, TBC | 
+| 13:00 | Lunch                                              | |
+| 14:00 | Social Media in Research                           | Tama Leaver |
+| 15:30 | Afternoon Tea                                      | |
+| 16:00 |  AWARE presentation                                | TBC |
+| 16:15 | CV advice (presentation + panel session)           | Gill Neville |
+| 17:30 | Digital Toolbox Poster session + light refreshment | |
 
 ### Day 2
 | Time  | Activity                                            |
