@@ -26,11 +26,11 @@ Tentative program, subject to change
 | ----- | --------------------------------------------------- | ------------------ |
 | 9:30  | Programming with Python **or** Programming with R   | Andrew Rohl, Philipp Bayer, Raffaella Demichelis, TBC |
 | 11:00 | Morning Coffee                                      |
-| 11:15 | Programming with ... (ctd)                          |
+| 11:15 | Programming with ... (ctd)                          | Andrew Rohl, Philipp Bayer, Raffaella Demichelis, TBC |
 | 13:00 | Lunch                                               |
-| 14:00 | Programming with ... (ctd)                          |
+| 14:00 | Programming with ... (ctd)                          | Andrew Rohl, Philipp Bayer, Raffaella Demichelis, TBC |
 | 15:30 | Afternoon Tea                                       |
-| 16:00 | Programming with ... (ctd)                          |
+| 16:00 | Programming with ... (ctd)                          | Andrew Rohl, Philipp Bayer, Raffaella Demichelis, TBC |
 | 17:30 | Social dinner or BBQ, possible Telescope experience |
 
 ### Day 3
@@ -40,7 +40,7 @@ Tentative program, subject to change
 | 11:00 | Morning Coffee                 |
 | 11:15 | Version Control with Git (ctd) | Philipp Bayer |
 | 13:00 | Lunch                          |
-| 14:00 | Choose one of: <ul><li>Document editing with LaTeX</li><li>Visualizing your data on the web using D3</li><li>Natural language processing with NLTK</li><li>NVivo</li></ul>               | <ul><li>Raffaella Demichelis</li><li>Andrew Rohl</li><li>TBC</li><li>Amma Buckley</li></ul>
+| 14:00 | Choose one of: <ul><li>Document editing with LaTeX</li><li>Visualizing your data on the web using D3</li><li>Natural language processing with NLTK</li><li>NVivo</li></ul>               | <ul><li>Raffaella Demichelis</li><li>Andrew Rohl</li><li>TBC</li><li>Amma Buckley</li></ul> |
 | 15:30 | Afternoon Tea                  |
-| 16:00 | Option (ctd)                   |
+| 16:00 | Option (ctd)                   | <ul><li>Raffaella Demichelis</li><li>Andrew Rohl</li><li>TBC</li><li>Amma Buckley</li></ul> |
 | 15:00 | Finish                         |
