@@ -11,7 +11,9 @@ Here's a summary of the steps involved in being a host site for ResBaz 2016:
 
 4. Advertise your event
   * The main [ResBaz website](https://feb2016.resbaz.com/) has a map with pins corresponding to each of the host sites. If you click on those pins they'll take you to the dedicated webpage for that site.
-  * To create and launch your own site page, head to [this GitHub repository](https://github.com/resbaz/resbaz-2016-02-01) which hosts the source code for the website. The README has instructions for creating site pages.
+    * To create and launch your own site page, head to [this GitHub repository](https://github.com/resbaz/resbaz-2016-02-01) which hosts the source code for the website. The README has instructions for creating site pages.
+  * Please use the #ResBaz hashtag whenever tweeting about your event
+  * If you need a copy of the ResBaz logo for advertising purposes, you can find it (in many different file formats) at [this folder](https://github.com/resbaz/resbaz-2016-02-01/tree/gh-pages/img/resbaz_logos) of the GitHub repository 
 
 5. Sort out your local registration process
   * Each site will manage its own registrations using a platform like Google Forms or Eventbrite (check out the [Melbourne registration form](http://go.unimelb.edu.au/2ura) as an example) 
