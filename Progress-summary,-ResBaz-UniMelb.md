@@ -25,9 +25,9 @@ The Research Bazaar 2016 Conference will be held in various locations around the
 
 **The registration process for Research Bazaar conference consisted of 6 simple steps**
 
-1. Fill out the ResBaz 2016 Global Pre-Assessment survey [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura)
-2. Go to [http://www.resbaz.com](http://www.resbaz.com) and choose the local site that you want to attend
-3. Fill in the ResBaz registration form for the local ResBaz site (ex. for Melbourne the link is [http://go.unimelb.edu.au/2ura](http://go.unimelb.edu.au/2ura))
+1. Go to [http://www.resbaz.com](http://www.resbaz.com) and choose the local site that you want to attend
+2. Fill in the ResBaz registration form for the local ResBaz site (ex. for Melbourne the link is [http://go.unimelb.edu.au/2ura](http://go.unimelb.edu.au/2ura))
+3. (Optional) Fill out the ResBaz 2016 Global survey [http://go.unimelb.edu.au/4ura](http://go.unimelb.edu.au/4ura)
 4. Wait for acceptance email and further instructions
 5. Fill in the eventbrite form to confirm your attendance and submit your poster profile (details will be in the acceptance email)
 6. Come and Enjoy ResBaz in 1-3 February 2016 ! :)
