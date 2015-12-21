@@ -18,7 +18,7 @@ The list below shows the status of each of the host sites and gives a link to th
 | Adelaide, Australia | TBA | | [Vicky Thomson](https://twitter.com/Vicki_Thomson), [Katie Hannan](@katykat) | | |
 | Quito, Ecuador | TBA | [Ecuadorian Research and Entrepreneurship Network](https://twitter.com/ERENAustralia) | [Ivan Sanchez](https://twitter.com/1vand1ng0) | [Daniel Pazmino](https://twitter.com/danielpazminov), [Shazia Ruybal](https://twitter.com/ShaziaRuybal) | |
 | Norman, Oklahoma | University of Oklahoma | | [Tara Carlisle](https://twitter.com/oudigischolar) | [Jonah Duckles](https://twitter.com/jduckles) |  |
-| Vancouver, Canada | Simon Fraser University |  | [Jenna Thomson](https://twitter.com/jennatweets)|  ||
+| Vancouver, Canada | Simon Fraser University | [SFU Library Research Commons](http://www.lib.sfu.ca/about/branches-depts/rc/networking/research-bazaar) | [Jenna Thomson](https://twitter.com/jennatweets)|  ||
 | Christchurch, NZ | University of Canterbury School of Health Sciences | | [Arin Basu](http://twitter.com/arinbasu) | ||
 
 **Sites interested in a possible mid-2016 event**
