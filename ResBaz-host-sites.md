@@ -28,6 +28,5 @@ The list below shows the status of each of the host sites and gives a link to th
 | Boston, Massachusetts | Harvard-Smithsonian Center for Astrophysics | | [Chris Erdmann](https://twitter.com/libcce) | | |
 | Hong Kong, China | TBA | Kun Hang Group | [Daniel Ng](mailto:daniel.ng@kunhanggroup.com) | | |
 | Poole, England | Bournemouth University |  | [Julie Northam](https://twitter.com/researchjulie) |  |  |
-| Southampton, England | University of Southampton | [Software Sustainability Institute]
-(https://twitter.com/softwaresaved) | [Les Carr](https://twitter.com/lescarr) |  |  | 
+| Southampton, England | University of Southampton | [Software Sustainability Institute](https://twitter.com/softwaresaved) | [Les Carr](https://twitter.com/lescarr) |  |  | 
 | Tucson, Arizona | University of Arizona | [Cyverse](https://cyverse.org/) | [Julian Pistorius](https://twitter.com/jpistorius) |  |  | 
