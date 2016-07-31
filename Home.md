@@ -1,3 +1,6 @@
+### Note: This "Cookbook" was used for the ResBaz 2016 event. See [here](https://www.gitbook.com/book/heydejan/resbaz-cookbook/details) for the 2017 ResBaz cookbook
+
+
 Welcome to the Research Bazaaar (ResBaz) Cookbook! 
 
 ResBaz is a global movement that aims to equip researchers with the digital skills required to conduct cutting-edge research in the 21st century. Rather than relying solely on external assistance from IT professionals, our focus is on empowering researchers to help themselves. This is achieved through "community, conference and campaign," and this wiki contains tips, tricks and advice relevant to each of those areas.
